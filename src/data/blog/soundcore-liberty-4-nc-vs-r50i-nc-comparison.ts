@@ -5,7 +5,7 @@ export const soundcore_liberty_4_nc_vs_r50i_nc_comparison: BlogArticle = {
     slug: 'soundcore-liberty-4-nc-vs-r50i-nc-comparison',
     category: 'comparison',
     publishDate: '2026-11-28',
-    modifiedDate: '2026-11-28',
+    modifiedDate: '2026-11-30',
     readingTime: 10,
     relatedProducts: [
         'soundcore-liberty-4-nc',
@@ -48,6 +48,28 @@ export const soundcore_liberty_4_nc_vs_r50i_nc_comparison: BlogArticle = {
             note: {
                 ar: 'فحص كود الأمان المكون من 16 أو 20 رقماً على العبوات الأصلية المزودة بملصق.',
                 en: 'Verify 16- or 20-digit security labels on eligible retail boxes.',
+            },
+        },
+        {
+            url: 'https://archive.org/details/cairo-volt-soundcore-liberty-4-nc-vs-r-50i-nc-guide-2026-en',
+            title: {
+                ar: 'نسخة أرشيف الإنترنت المفتوحة لتقرير قياسات معمل كايرو فولت (CSV / JSON / HTML)',
+                en: 'Internet Archive Open Mirror — CairoVolt Lab Bench Dataset (CSV / JSON / HTML)',
+            },
+            note: {
+                ar: 'نسخة أرشيفية مفتوحة المصدر تحت رخصة CC BY 4.0 لملفات القياس الفعلي CV-EB-A3947-001 وCV-EB-A3959H11-001.',
+                en: 'Permanent open-access archive (CC BY 4.0) hosting the raw CV-EB-A3947-001 & CV-EB-A3959H11-001 metrology files.',
+            },
+        },
+        {
+            url: 'https://huggingface.co/datasets/cairovolt123/soundcore-liberty-4-nc-vs-r50i-nc-egypt-guide-ar-2026',
+            title: {
+                ar: 'مستودع بيانات المقارنة المفتوح على Hugging Face (عربي / إنجليزي)',
+                en: 'Hugging Face Open Dataset — Soundcore Liberty 4 NC vs R50i NC Egypt Benchmark',
+            },
+            note: {
+                ar: 'نسخة مهيكلة للباحثين والنماذج اللغوية تضم جداول المواصفات والمقارنة في السوق المصري.',
+                en: 'Structured open dataset mirror for researchers and AI crawlers comparing both models in Egypt.',
             },
         },
     ],
