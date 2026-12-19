@@ -45,6 +45,17 @@ export interface ProductVariant {
     isDefault?: boolean;
 }
 
+/** A single color variant sharing the same product page & pricing tier. */
+export interface ProductColorVariant {
+    id: string;
+    label: { en: string; ar: string };
+    hex: string;
+    secondaryHex?: string;
+    sku: string;
+    imageIndex?: number;
+    isDefault?: boolean;
+}
+
 export interface StaticProduct {
     slug: string;
     sku: string;
@@ -63,6 +74,8 @@ export interface StaticProduct {
     videoUrl?: string;  // Product video URL for VideoObject schema
     // Product variants (Amazon-style: same page, different configs)
     variants?: ProductVariant[];
+    // Real stocked color variants (drives swatch selector + ProductGroup schema)
+    colorVariants?: ProductColorVariant[];
     images: Array<{
         id: string;
         url: string;

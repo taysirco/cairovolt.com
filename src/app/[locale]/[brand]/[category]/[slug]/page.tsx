@@ -17,6 +17,7 @@ import { logger } from '@/lib/logger';
 import ShareAnalytics from '@/components/content/ShareAnalytics';
 import { BostaTracker } from '@/lib/bosta';
 import { getMerchantProductBrandSlug, getMerchantProductUrl, isRecallAffectedSlug, SEO_NOINDEX_PRODUCT_SLUGS } from '@/lib/merchant-product-data';
+import type { ProductColorVariant } from '@/lib/static-products';
 import { getProductEntityMeta } from '@/lib/org-sameas';
 import { getSiblingComparisonForProduct } from '@/lib/sibling-comparisons';
 import { categoryContent } from '@/data/category-content';
@@ -87,6 +88,7 @@ interface Product {
         ar?: { name?: string; description?: string; shortDescription?: string; features?: string[]; metaTitle?: string; metaDesc?: string; faqs?: Array<{ question: string; answer: string }> };
     };
     meta?: { keywords?: string; mainTerm?: string; canonical?: string };
+    colorVariants?: ProductColorVariant[];
 }
 
 /**
@@ -633,7 +635,8 @@ export default async function ProductPage({ params }: Props) {
                         alt: img.alt || '',
                         width: img.width,
                         height: img.height,
-                    })) || []
+                    })) || [],
+                    colorVariants: product.colorVariants,
                 }}
                 locale={locale}
                 aggregateRating={verifiedAggregateRating ? {
@@ -732,6 +735,7 @@ export default async function ProductPage({ params }: Props) {
                     expertOpinion: (product as any).expertOpinion,
                     // eslint-disable-next-line @typescript-eslint/no-explicit-any
                     variants: (product as any).variants,
+                    colorVariants: product.colorVariants,
                 } as Product}
                 relatedProducts={relatedProducts}
                 alsoBoughtProducts={alsoBoughtProducts}

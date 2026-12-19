@@ -2,6 +2,29 @@
 export const anker_soundcore_r50i_nc = {
         slug: "anker-soundcore-r50i-nc", sku: "SH30", brand: "Soundcore", categorySlug: "audio",
         gtin: "194644197421", gtin13: "0194644197421", mpn: "A3959H11", price: 1374, originalPrice: 1650, stock: 812, featured: true, status: "active",
+        colorVariants: [
+            {
+                id: "black",
+                label: { en: "Black", ar: "أسود" },
+                hex: "#171717",
+                sku: "SH30-BLK",
+                imageIndex: 1,
+                isDefault: true,
+            },
+            {
+                id: "white",
+                label: { en: "White", ar: "أبيض" },
+                hex: "#F3F4F6",
+                sku: "SH30-WHT",
+            },
+            {
+                id: "blue-white",
+                label: { en: "Blue & White", ar: "أزرق في أبيض" },
+                hex: "#2563EB",
+                secondaryHex: "#F3F4F6",
+                sku: "SH30-BLW",
+            },
+        ],
         images: [
             { id: "img_1", url: "/products/anker/anker-soundcore-r50i-nc/anker-soundcore-r50i-nc-earbud-anc-driver-detail-closeup.webp", alt: "سماعة ساوندكور R50i NC مع إلغاء ضوضاء - كايرو فولت", order: 0, isPrimary: true, width: 1080, height: 1080 },
             { id: "img_2", url: "/products/anker/anker-soundcore-r50i-nc/anker-soundcore-r50i-nc-active-noise-cancelling-earbuds-cairovolt.webp", alt: "Soundcore R50i NC ANC earbuds with case - Egypt - A3959 - CairoVolt", order: 1, isPrimary: false, width: 1080, height: 1080 },
@@ -78,8 +101,8 @@ export const anker_soundcore_r50i_nc = {
                     "Fast Charge: 10 min = up to 2h playback (manufacturer-rated)",
                     "18-Month Written CairoVolt Store Warranty & Cash on Delivery in Egypt"
                 ],
-                metaTitle: "Anker Soundcore R50i NC Price in Egypt (A3959) | CairoVolt",
-                metaDesc: "Buy Anker Soundcore R50i NC (A3959) in Egypt from official distributor CairoVolt: 42dB ANC, up to 45h battery, phone-stand case, 18-month warranty & COD.",
+                metaTitle: "Anker Soundcore R50i NC Price in Egypt: 1,374 EGP | CairoVolt",
+                metaDesc: "Buy Soundcore R50i NC (A3959) at 1,374 EGP from official distributor CairoVolt: 42dB ANC, Black/White/Blue-White, phone-stand case, 18-mo warranty & COD.",
                 faqs: [
                     {
                         question: "What is the difference between Soundcore R50i NC (A3959) and standard R50i (A3949)?",
@@ -169,8 +192,8 @@ export const anker_soundcore_r50i_nc = {
                     "شحن سريع معلن: 10 دقائق = حتى ساعتين تشغيل",
                     "ضمان متجر كايرو فولت المكتوب 18 شهرًا والدفع عند الاستلام في مصر"
                 ],
-                metaTitle: "سعر سماعة انكر ساوندكور R50i NC في مصر (A3959) | كايرو فولت",
-                metaDesc: "اطلب سماعة انكر ساوندكور R50i NC (A3959) الأصلية من كايرو فولت (موزع رسمي): عزل 42dB، بطارية حتى 45 ساعة، علبة بحامل، ضمان 18 شهرًا ودفع عند الاستلام.",
+                metaTitle: "سعر سماعة انكر R50i NC في مصر 1,374 ج | كايرو فولت",
+                metaDesc: "سماعة انكر ساوندكور R50i NC (A3959) بسعر 1,374 ج من الموزع الرسمي كايرو فولت: عزل 42dB، أسود/أبيض/أزرق×أبيض، ضمان 18 شهرًا والدفع عند الاستلام.",
                 faqs: [
                     {
                         question: "ما الفرق بين ساوندكور R50i NC (A3959) وبين R50i العادية (A3949)؟",

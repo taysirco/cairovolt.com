@@ -228,6 +228,11 @@ export async function POST(req: NextRequest) {
                 const catalogVariant = res.variantId
                     ? catalogProduct.variants?.find(variant => variant.id === res.variantId)
                     : undefined;
+                const matchedColor = !catalogVariant
+                    ? catalogProduct.colorVariants?.find(
+                        cv => (res.variantId && cv.id === res.variantId) || (it.sku && cv.sku === it.sku),
+                    )
+                    : undefined;
                 const primaryImage = catalogProduct.images.find(image => image.isPrimary)?.url
                     || catalogProduct.images[0]?.url;
                 const baseName = catalogProduct.translations.ar.name
@@ -235,11 +240,13 @@ export async function POST(req: NextRequest) {
                     || catalogProduct.slug;
                 const authoritativeName = catalogVariant
                     ? `${baseName} — ${catalogVariant.model} (${catalogVariant.capacity})`
-                    : baseName;
+                    : matchedColor
+                        ? `${baseName} — ${matchedColor.label.ar}`
+                        : baseName;
                 const priced: NormalizedOrderItem = omitUndefinedFields({
-                    productId: `static_${catalogProduct.slug}${catalogVariant ? `_${catalogVariant.id}` : ''}`,
+                    productId: `static_${catalogProduct.slug}${catalogVariant ? `_${catalogVariant.id}` : matchedColor ? `_${matchedColor.id}` : ''}`,
                     slug: catalogProduct.slug,
-                    sku: res.sku || resolveItemSku({ productId: `static_${catalogProduct.slug}` }),
+                    sku: matchedColor ? matchedColor.sku : (res.sku || resolveItemSku({ productId: `static_${catalogProduct.slug}` })),
                     name: authoritativeName,
                     brand: catalogProduct.brand,
                     image: primaryImage,

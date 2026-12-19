@@ -31,6 +31,7 @@ export interface CatalogProductCore {
     status: string;
     featured: boolean;
     variants?: CatalogVariantCore[];
+    colorVariants?: Array<{ id: string; sku: string }>;
     translations?: { en?: { name?: string } };
     /**
      * How the product itself takes power, when stated by the manufacturer.
@@ -91,7 +92,9 @@ export function resolveCatalogPricingFrom<T extends CatalogProductCore>(
     if (!product && item?.slug) product = catalog.find(p => p.slug === item.slug);
     if (!product && item?.sku) {
         const skuMatches = catalog.filter(p =>
-            p.sku === item.sku || (p.variants || []).some(v => v.sku === item.sku));
+            p.sku === item.sku
+            || (p.variants || []).some(v => v.sku === item.sku)
+            || (p.colorVariants || []).some(cv => cv.sku === item.sku));
         if (skuMatches.length > 1) {
             return { status: 'ambiguous', slugs: skuMatches.map(match => match.slug) };
         }
@@ -119,6 +122,23 @@ export function resolveCatalogPricingFrom<T extends CatalogProductCore>(
             slug: product.slug,
             variantId: variant.id,
         };
+    }
+
+    // منتج بألوان متعددة (نفس السعر؛ المتغيّر اختياري حفاظاً على السلال القديمة والكومبو)
+    if (product.colorVariants && product.colorVariants.length > 0) {
+        const colorVariant =
+            (variantId && product.colorVariants.find(cv => cv.id === variantId)) ||
+            (item?.sku && product.colorVariants.find(cv => cv.sku === item.sku)) ||
+            undefined;
+        if (colorVariant) {
+            return {
+                status: 'ok',
+                price: product.price,
+                sku: colorVariant.sku,
+                slug: product.slug,
+                variantId: colorVariant.id,
+            };
+        }
     }
 
     return { status: 'ok', price: product.price, sku: product.sku, slug: product.slug };

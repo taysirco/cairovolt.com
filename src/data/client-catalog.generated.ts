@@ -26,6 +26,7 @@ export interface ClientCatalogProduct {
     translations: { en: { name: string }; ar: { name: string } };
     image?: { url: string; alt: string };
     variants?: ClientCatalogVariant[];
+    colorVariants?: Array<{ id: string; sku: string }>;
 }
 
 export const clientCatalog: ClientCatalogProduct[] = [
@@ -1244,7 +1245,21 @@ export const clientCatalog: ClientCatalogProduct[] = [
         "image": {
             "url": "/products/anker/anker-soundcore-r50i-nc/anker-soundcore-r50i-nc-earbud-anc-driver-detail-closeup.webp",
             "alt": "سماعة ساوندكور R50i NC مع إلغاء ضوضاء - كايرو فولت"
-        }
+        },
+        "colorVariants": [
+            {
+                "id": "black",
+                "sku": "SH30-BLK"
+            },
+            {
+                "id": "white",
+                "sku": "SH30-WHT"
+            },
+            {
+                "id": "blue-white",
+                "sku": "SH30-BLW"
+            }
+        ]
     },
     {
         "slug": "anker-soundcore-r50i",
@@ -1343,7 +1358,7 @@ export const clientCatalog: ClientCatalogProduct[] = [
         "sku": "SH09",
         "brand": "Soundcore",
         "categorySlug": "audio",
-        "price": 2745,
+        "price": 2945,
         "originalPrice": 3300,
         "stock": 1176,
         "featured": true,
@@ -1359,7 +1374,21 @@ export const clientCatalog: ClientCatalogProduct[] = [
         "image": {
             "url": "/products/anker/soundcore-liberty-4-nc/soundcore-liberty-4-nc-features-angle-cairovolt.webp",
             "alt": "سماعة ساوندكور ليبرتي 4 NC لاسلكية عزل ضوضاء - A3947 - كايرو فولت"
-        }
+        },
+        "colorVariants": [
+            {
+                "id": "black",
+                "sku": "SH09-BLK"
+            },
+            {
+                "id": "navy-blue",
+                "sku": "SH09-NVY"
+            },
+            {
+                "id": "white",
+                "sku": "SH09-WHT"
+            }
+        ]
     },
     {
         "slug": "soundcore-a30i-earbuds",

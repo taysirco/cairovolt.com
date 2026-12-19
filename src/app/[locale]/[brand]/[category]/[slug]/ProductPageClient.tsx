@@ -7,7 +7,7 @@ import { oaiContentsViewed } from '@/lib/openai-ads/pixel';
 import Link from 'next/link';
 import { ProductImage } from '@/components/ui/ProductImage';
 import { useTranslations } from 'next-intl';
-import { useState, useEffect, useRef, useMemo } from 'react';
+import { useState, useEffect, useRef, useMemo, useSyncExternalStore } from 'react';
 import dynamic from 'next/dynamic';
 import { useCart } from '@/context/CartContext';
 import ProductGuarantees from '@/components/products/ProductGuarantees';
@@ -21,7 +21,9 @@ import OpenInBrowserBanner from '@/components/OpenInBrowserBanner';
 import WhatsAppNudge from '@/components/WhatsAppNudge';
 import type { AggregateRating, Review } from '@/components/reviews/VerifiedReviews';
 import type { RegionalStats } from '@/lib/bosta';
-import type { ProductVariant } from '@/lib/static-products';
+import type { ProductVariant, ProductColorVariant } from '@/lib/static-products';
+import ColorVariantSelector from '@/components/products/ColorVariantSelector';
+import ProductSectionTabs, { type ProductSectionTabItem } from '@/components/products/ProductSectionTabs';
 import {
     getBrandDisplayName,
     localizeArabicFields,
@@ -105,6 +107,7 @@ interface Product {
     };
     meta?: { keywords?: string; mainTerm?: string };
     variants?: ProductVariant[];
+    colorVariants?: ProductColorVariant[];
 }
 
 interface ProductPageClientProps {
@@ -158,6 +161,11 @@ interface ProductPageClientProps {
 /** True when the text contains at least one Arabic letter. */
 const hasArabicLetters = (text: string): boolean => /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/u.test(text);
 
+const subscribeUrlSearch = (onStoreChange: () => void) => {
+    window.addEventListener('popstate', onStoreChange);
+    return () => window.removeEventListener('popstate', onStoreChange);
+};
+
 export default function ProductPageClient({ product, relatedProducts = [], alsoBoughtProducts = [], guides = [], bundleData, locale, brand, category, categoryRouteExists = true, deliveryIntelligence, userGovernorate, initialReviews, initialAggregateRating, productDetail, spin360FrameCount = 0, lastUpdated, siblingComparison }: ProductPageClientProps) {
     const isRTL = locale === 'ar';
     const tCommon = useTranslations('Common');
@@ -195,44 +203,87 @@ export default function ProductPageClient({ product, relatedProducts = [], alsoB
             || variants[0];
     }, [product.variants, product.mpn, product.gtin, product.gtin13, product.price]);
     const [selectedVariant, setSelectedVariant] = useState<ProductVariant | undefined>(defaultVariant);
+    // Real stocked color swatch state (drives swatch UI + SKU/label sent to cart)
+    const defaultColor = useMemo(() => {
+        const colors = product.colorVariants || [];
+        return colors.find((c) => c.isDefault) || colors[0];
+    }, [product.colorVariants]);
+    const urlColorParam = useSyncExternalStore(
+        subscribeUrlSearch,
+        () => new URLSearchParams(window.location.search).get('color') || '',
+        () => '',
+    );
+    const [userPickedColor, setUserPickedColor] = useState<ProductColorVariant | undefined>(undefined);
+    const selectedColor = useMemo(() => {
+        if (userPickedColor) return userPickedColor;
+        if (urlColorParam && product.colorVariants?.length) {
+            const match = product.colorVariants.find((c) => c.id === urlColorParam);
+            if (match) return match;
+        }
+        return defaultColor;
+    }, [userPickedColor, urlColorParam, product.colorVariants, defaultColor]);
     const warrantyPolicy = getCairoVoltWarrantyPolicy(product.slug, brand);
     const warrantyHref = isRTL ? warrantyPolicy.policyUrl : `/en${warrantyPolicy.policyUrl}`;
     const freeShippingFrom = FREE_SHIPPING_THRESHOLD.toLocaleString('en-US');
 
-    // Active pricing — variant overrides product-level values
+    // Active pricing — variant overrides product-level values; color overrides SKU
     const activePrice = selectedVariant?.price ?? product.price;
     const activeOriginalPrice = selectedVariant?.originalPrice ?? product.originalPrice;
-    const activeSku = selectedVariant?.sku ?? product.sku;
+    const activeSku = selectedColor?.sku ?? selectedVariant?.sku ?? product.sku;
     const activeStock = selectedVariant?.stock ?? (product.stock || 0);
     // Display-only pre-discount reference (never affects checkout/feed/schema)
     const discount = getDiscountInfo(activePrice, activeOriginalPrice);
 
-    // Variant-aware product for BundleSelector — overrides price/name with selected variant
+    // Variant-aware product for BundleSelector — overrides price/name/sku with selected variant or color
     const variantAwareMainProduct = useMemo(() => {
-        if (!selectedVariant) return product;
-        const variantName = selectedVariant.model;
-        return {
-            ...product,
-            id: `static_${product.slug}_${selectedVariant.id}`,
-            sku: selectedVariant.sku,
-            price: selectedVariant.price,
-            translations: {
-                ...product.translations,
-                en: {
-                    ...product.translations?.en,
-                    name: product.translations?.en?.name
-                        ? `${product.translations.en.name} (${variantName})`
-                        : variantName,
+        if (selectedVariant) {
+            const variantName = selectedVariant.model;
+            return {
+                ...product,
+                id: `static_${product.slug}_${selectedVariant.id}`,
+                sku: selectedVariant.sku,
+                price: selectedVariant.price,
+                translations: {
+                    ...product.translations,
+                    en: {
+                        ...product.translations?.en,
+                        name: product.translations?.en?.name
+                            ? `${product.translations.en.name} (${variantName})`
+                            : variantName,
+                    },
+                    ar: {
+                        ...product.translations?.ar,
+                        name: product.translations?.ar?.name
+                            ? localizeArabicBrandNames(`${product.translations.ar.name} (${variantName})`)
+                            : localizeArabicBrandNames(variantName),
+                    },
                 },
-                ar: {
-                    ...product.translations?.ar,
-                    name: product.translations?.ar?.name
-                        ? localizeArabicBrandNames(`${product.translations.ar.name} (${variantName})`)
-                        : localizeArabicBrandNames(variantName),
+            };
+        }
+        if (selectedColor) {
+            return {
+                ...product,
+                id: `static_${product.slug}_${selectedColor.id}`,
+                sku: selectedColor.sku,
+                translations: {
+                    ...product.translations,
+                    en: {
+                        ...product.translations?.en,
+                        name: product.translations?.en?.name
+                            ? `${product.translations.en.name} — ${selectedColor.label.en}`
+                            : selectedColor.label.en,
+                    },
+                    ar: {
+                        ...product.translations?.ar,
+                        name: product.translations?.ar?.name
+                            ? localizeArabicBrandNames(`${product.translations.ar.name} — ${selectedColor.label.ar}`)
+                            : selectedColor.label.ar,
+                    },
                 },
-            },
-        };
-    }, [product, selectedVariant]);
+            };
+        }
+        return product;
+    }, [product, selectedVariant, selectedColor]);
 
     // Sticky Buy Bar Logic
     const [showStickyBar, setShowStickyBar] = useState(false);
@@ -315,10 +366,15 @@ export default function ProductPageClient({ product, relatedProducts = [], alsoB
         });
         setTimeout(() => setShowAddedFeedback(false), 1500);
 
-        // Build the cart item name: include variant model if applicable
+        // Build the cart item name: include variant model or color if applicable
+        const activeColorLabel = selectedColor
+            ? (isRTL ? selectedColor.label.ar : selectedColor.label.en)
+            : '';
         const cartItemName = selectedVariant
             ? `${productName} — ${selectedVariant.model} (${selectedVariant.capacity})`
-            : productName;
+            : activeColorLabel
+                ? `${productName} — ${activeColorLabel}`
+                : productName;
 
         // Analytics: log add to cart (use active variant pricing)
         trackAddToCart({
@@ -331,13 +387,19 @@ export default function ProductPageClient({ product, relatedProducts = [], alsoB
         });
 
         // Cart update happens in background via useTransition in CartContext
+        const cartProductId = selectedVariant
+            ? `${product.id}_${selectedVariant.id}`
+            : selectedColor
+                ? `${product.id}_${selectedColor.id}`
+                : product.id;
         addToCart({
-            productId: selectedVariant ? `${product.id}_${selectedVariant.id}` : product.id,
-            sku: activeSku, // 🧬 بصمة القطعة (sku الـvariant إن وُجد وإلا sku المنتج)
+            productId: cartProductId,
+            sku: activeSku, // 🧬 بصمة القطعة (sku الـvariant/اللون إن وُجد وإلا sku المنتج)
             name: cartItemName,
             price: activePrice,
             quantity: quantity,
-            image: product.images?.[0]?.url,
+            image: (selectedColor?.imageIndex !== undefined && product.images?.[selectedColor.imageIndex]?.url)
+                || product.images?.[0]?.url,
             brand: product.brand
         });
         // إشارة انخراط: تُلغي/تُخفي نداء واتساب المتأخّر (العميل أضاف للسلة فعلاً)
@@ -892,6 +954,22 @@ export default function ProductPageClient({ product, relatedProducts = [], alsoB
                             );
                         })()}
 
+                        {/* ═══ Product Color Swatch Selector ═══ */}
+                        {product.colorVariants && product.colorVariants.length > 1 && (
+                            <ColorVariantSelector
+                                colors={product.colorVariants}
+                                selectedColorId={selectedColor?.id || product.colorVariants[0].id}
+                                onSelect={(color) => {
+                                    setUserPickedColor(color);
+                                    if (color.imageIndex !== undefined && product.images?.[color.imageIndex]) {
+                                        setSelectedImage(color.imageIndex);
+                                        setGalleryMode('photos');
+                                    }
+                                }}
+                                locale={locale}
+                            />
+                        )}
+
                         {/* ═══ Product Variant Selector ═══ */}
                         {product.variants && product.variants.length > 1 && (
                             <VariantSelector
@@ -1031,7 +1109,7 @@ export default function ProductPageClient({ product, relatedProducts = [], alsoB
                                 {/* Bundle Selector Component */}
                                 <div className="mt-8">
                                     <BundleSelector
-                                        key={selectedVariant?.id || 'default'}
+                                        key={selectedVariant?.id || selectedColor?.id || 'default'}
                                         mainProduct={variantAwareMainProduct}
                                         relatedProducts={relatedProducts}
                                         bundleData={bundleData}
@@ -1100,6 +1178,19 @@ export default function ProductPageClient({ product, relatedProducts = [], alsoB
 
             {/* Product Details */}
             <div className="container mx-auto px-3 sm:px-4 py-8 md:py-12">
+                {/* Sticky Scrollspy Section Jump Tabs — keeps 5,000+ words in SSR HTML while giving 1-tap access */}
+                {(() => {
+                    const sectionTabs: ProductSectionTabItem[] = [
+                        ...(productDesc ? [{ id: 'overview', label: isRTL ? 'الوصف والتفاصيل' : 'Overview', icon: '📋' }] : []),
+                        { id: 'specs', label: isRTL ? 'المواصفات' : 'Specs', icon: '📊' },
+                        ...(productDetail?.benchTest ? [{ id: 'bench-test', label: isRTL ? 'نتائج المعمل' : 'Lab Test', icon: '🔬' }] : []),
+                        { id: 'comparison', label: isRTL ? 'المقارنة' : 'Compare', icon: '⚖️' },
+                        { id: 'faqs', label: isRTL ? 'الأسئلة' : 'FAQs', icon: '❓' },
+                        { id: 'reviews', label: isRTL ? 'التقييمات' : 'Reviews', icon: '⭐' },
+                    ];
+                    return <ProductSectionTabs items={sectionTabs} isRTL={isRTL} />;
+                })()}
+
                 <div className="bg-white dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-800 shadow-lg max-w-full">
                     {/* Features section removed — same data already in Description (narrative) + Specifications (table) */}
 
@@ -1118,117 +1209,9 @@ export default function ProductPageClient({ product, relatedProducts = [], alsoB
                         />
                     </section>
 
-                    {/* Editorial guidance, FAQs and comparison */}
-                    <div className="p-6 md:p-8 border-b border-gray-100 dark:border-gray-800 cv-auto">
-                        {/* Expert review + calculator — collapsed to keep the page short */}
-                        <CollapsibleSection
-                            summary={
-                                <h3 className="text-xl font-bold flex items-center gap-2 text-gray-900 dark:text-white">
-                                    <span aria-hidden>💡</span>
-                                    {isRTL ? 'رأي الخبير ونصائح الشراء' : 'Expert review & buying advice'}
-                                </h3>
-                            }
-                        >
-                            <ExpertOpinion
-                                productName={productName}
-                                brand={translatedBrand}
-                                category={category}
-                                locale={locale}
-                                customOpinion={isRTL
-                                    ? localizeArabicBrandNames(product.expertOpinion?.ar || '')
-                                    : product.expertOpinion?.en}
-                            />
-
-                            {/* BackupTimeCalculator — only for power bank products with parseable capacity */}
-                            {category === 'power-banks' && parsedCapacity && (
-                                <div className="border-t border-gray-100 dark:border-gray-800 my-6 pt-6">
-                                    <BackupTimeCalculator
-                                        locale={locale}
-                                        productName={productName}
-                                        batteryCapacityMah={parsedCapacity.mah}
-                                        batteryWh={parsedCapacity.wh}
-                                    />
-                                </div>
-                            )}
-                        </CollapsibleSection>
-
-                        {/* Smart Product FAQs (Prioritize Specific Layout) */}
-                        <div className="border-t border-gray-100 dark:border-gray-800 my-6 pt-6">
-                            {/* Pass specific FAQs if they exist */}
-                            {currentTranslation?.faqs && currentTranslation.faqs.length > 0 ? (
-                                <div className="my-8">
-                                    <CollapsibleSection
-                                        summary={
-                                            <h3 className="text-xl font-bold flex items-center gap-2 text-gray-900 dark:text-white">
-                                                <SvgIcon name="question" className="w-5 h-5" />
-                                                {isRTL ? 'أسئلة شائعة عن المنتج' : 'Product FAQs'}
-                                            </h3>
-                                        }
-                                    >
-                                        <div className="space-y-3">
-                                            {currentTranslation.faqs.map((faq, idx) => (
-                                                <details key={idx} className="group bg-gray-50 dark:bg-gray-800/50 rounded-xl border border-gray-100 dark:border-gray-800/50 open:bg-blue-50/50 dark:open:bg-blue-900/10">
-                                                    <summary className="flex items-center justify-between p-4 cursor-pointer font-medium text-gray-800 dark:text-gray-200">
-                                                        <span>{faq.question}</span>
-                                                        <span className="text-xl group-open:rotate-180 transition-transform text-blue-500">
-                                                            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
-                                                        </span>
-                                                    </summary>
-                                                    {/* Answers may carry internal links (sibling models, category
-                                                        pages). Rendering them as a plain string printed the raw
-                                                        <a href=…> markup as visible text on 64 answers across the
-                                                        catalogue. Same sanitize + locale-aware link pipeline the
-                                                        description already uses, so the i18n quarantine still holds. */}
-                                                    <p
-                                                        className="px-4 pb-4 text-gray-600 dark:text-gray-400 text-sm leading-relaxed [&_a]:text-blue-700 [&_a]:underline dark:[&_a]:text-blue-400"
-                                                        dangerouslySetInnerHTML={{
-                                                            __html: isRTL
-                                                                ? localizeArabicBrandHtml(localizeInternalLinks(sanitizeHtml(faq.answer), locale))
-                                                                : localizeInternalLinks(sanitizeHtml(faq.answer), locale),
-                                                        }}
-                                                    />
-                                                </details>
-                                            ))}
-                                        </div>
-                                    </CollapsibleSection>
-                                </div>
-                            ) : (
-                                <ProductFAQ
-                                    categorySlug={category}
-                                    locale={locale}
-                                    t={tFAQ}
-                                />
-                            )}
-                        </div>
-
-                        {/* Product Comparison Table — collapsed to keep the page short */}
-                        <CollapsibleSection
-                            className="border-t border-gray-100 dark:border-gray-800 mt-6 pt-6"
-                            summary={
-                                <h3 className="text-xl font-bold flex items-center gap-2 text-gray-900 dark:text-white">
-                                    <span aria-hidden>⚖️</span>
-                                    {isRTL ? 'قارن مع منتجات مشابهة' : 'Compare with similar products'}
-                                </h3>
-                            }
-                        >
-                            <ProductComparisonTable
-                                product={{
-                                    slug: product.slug,
-                                    brand: product.brand,
-                                    price: activePrice,
-                                    translations: {
-                                        en: { name: product.translations?.en?.name || product.slug },
-                                        ar: { name: localizeArabicBrandNames(product.translations?.ar?.name || product.slug) }
-                                    }
-                                }}
-                                locale={locale}
-                            />
-                        </CollapsibleSection>
-                    </div>
-
                     {/* Description Section — title visible, body collapsed (content stays in HTML) */}
                     {productDesc && (
-                        <section className="p-6 md:p-8 border-b border-gray-100 dark:border-gray-800 cv-auto" aria-label={isRTL ? 'وصف المنتج' : 'Product Description'}>
+                        <section id="overview" tabIndex={-1} className="p-6 md:p-8 border-b border-gray-100 dark:border-gray-800 cv-auto scroll-mt-32 md:scroll-mt-40" aria-label={isRTL ? 'وصف المنتج' : 'Product Description'}>
                             <CollapsibleSection
                                 summary={
                                     <h2 className="text-2xl font-bold flex items-center gap-2 text-gray-900 dark:text-white">
@@ -1250,7 +1233,7 @@ export default function ProductPageClient({ product, relatedProducts = [], alsoB
                     )}
 
                     {/* Product specifications — collapsed by default to shorten the page */}
-                    <section className="p-6 md:p-8" aria-label={isRTL ? 'مواصفات المنتج' : 'Product Specifications'}>
+                    <section id="specs" tabIndex={-1} className="p-6 md:p-8 border-b border-gray-100 dark:border-gray-800 scroll-mt-32 md:scroll-mt-40" aria-label={isRTL ? 'مواصفات المنتج' : 'Product Specifications'}>
                       <CollapsibleSection
                         summary={
                             <h2 className="text-2xl font-bold flex items-center gap-2">
@@ -1343,13 +1326,123 @@ export default function ProductPageClient({ product, relatedProducts = [], alsoB
                     {productDetail?.benchTest && (
                         <BenchTestSection data={productDetail.benchTest} isRTL={isRTL} />
                     )}
+
+                    {/* Editorial guidance, comparison and FAQs (aligned with top-to-bottom tab order) */}
+                    <div className="p-6 md:p-8 border-t border-gray-100 dark:border-gray-800 cv-auto">
+                        {/* Expert review + calculator — collapsed to keep the page short */}
+                        <CollapsibleSection
+                            summary={
+                                <h3 className="text-xl font-bold flex items-center gap-2 text-gray-900 dark:text-white">
+                                    <span aria-hidden>💡</span>
+                                    {isRTL ? 'رأي الخبير ونصائح الشراء' : 'Expert review & buying advice'}
+                                </h3>
+                            }
+                        >
+                            <ExpertOpinion
+                                productName={productName}
+                                brand={translatedBrand}
+                                category={category}
+                                locale={locale}
+                                customOpinion={isRTL
+                                    ? localizeArabicBrandNames(product.expertOpinion?.ar || '')
+                                    : product.expertOpinion?.en}
+                            />
+
+                            {/* BackupTimeCalculator — only for power bank products with parseable capacity */}
+                            {category === 'power-banks' && parsedCapacity && (
+                                <div className="border-t border-gray-100 dark:border-gray-800 my-6 pt-6">
+                                    <BackupTimeCalculator
+                                        locale={locale}
+                                        productName={productName}
+                                        batteryCapacityMah={parsedCapacity.mah}
+                                        batteryWh={parsedCapacity.wh}
+                                    />
+                                </div>
+                            )}
+                        </CollapsibleSection>
+
+                        {/* Product Comparison Table — collapsed to keep the page short */}
+                        <div id="comparison" tabIndex={-1} className="scroll-mt-32 md:scroll-mt-40">
+                        <CollapsibleSection
+                            className="border-t border-gray-100 dark:border-gray-800 mt-6 pt-6"
+                            summary={
+                                <h3 className="text-xl font-bold flex items-center gap-2 text-gray-900 dark:text-white">
+                                    <span aria-hidden>⚖️</span>
+                                    {isRTL ? 'قارن مع منتجات مشابهة' : 'Compare with similar products'}
+                                </h3>
+                            }
+                        >
+                            <ProductComparisonTable
+                                product={{
+                                    slug: product.slug,
+                                    brand: product.brand,
+                                    price: activePrice,
+                                    translations: {
+                                        en: { name: product.translations?.en?.name || product.slug },
+                                        ar: { name: localizeArabicBrandNames(product.translations?.ar?.name || product.slug) }
+                                    }
+                                }}
+                                locale={locale}
+                            />
+                        </CollapsibleSection>
+                        </div>
+
+                        {/* Smart Product FAQs (Prioritize Specific Layout) */}
+                        <div id="faqs" tabIndex={-1} className="border-t border-gray-100 dark:border-gray-800 my-6 pt-6 scroll-mt-32 md:scroll-mt-40">
+                            {/* Pass specific FAQs if they exist */}
+                            {currentTranslation?.faqs && currentTranslation.faqs.length > 0 ? (
+                                <div className="my-8">
+                                    <CollapsibleSection
+                                        summary={
+                                            <h3 className="text-xl font-bold flex items-center gap-2 text-gray-900 dark:text-white">
+                                                <SvgIcon name="question" className="w-5 h-5" />
+                                                {isRTL ? 'أسئلة شائعة عن المنتج' : 'Product FAQs'}
+                                            </h3>
+                                        }
+                                    >
+                                        <div className="space-y-3">
+                                            {currentTranslation.faqs.map((faq, idx) => (
+                                                <details key={idx} className="group bg-gray-50 dark:bg-gray-800/50 rounded-xl border border-gray-100 dark:border-gray-800/50 open:bg-blue-50/50 dark:open:bg-blue-900/10">
+                                                    <summary className="flex items-center justify-between p-4 cursor-pointer font-medium text-gray-800 dark:text-gray-200">
+                                                        <span>{faq.question}</span>
+                                                        <span className="text-xl group-open:rotate-180 transition-transform text-blue-500">
+                                                            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
+                                                        </span>
+                                                    </summary>
+                                                    {/* Answers may carry internal links (sibling models, category
+                                                        pages). Rendering them as a plain string printed the raw
+                                                        <a href=…> markup as visible text on 64 answers across the
+                                                        catalogue. Same sanitize + locale-aware link pipeline the
+                                                        description already uses, so the i18n quarantine still holds. */}
+                                                    <p
+                                                        className="px-4 pb-4 text-gray-600 dark:text-gray-400 text-sm leading-relaxed [&_a]:text-blue-700 [&_a]:underline dark:[&_a]:text-blue-400"
+                                                        dangerouslySetInnerHTML={{
+                                                            __html: isRTL
+                                                                ? localizeArabicBrandHtml(localizeInternalLinks(sanitizeHtml(faq.answer), locale))
+                                                                : localizeInternalLinks(sanitizeHtml(faq.answer), locale),
+                                                        }}
+                                                    />
+                                                </details>
+                                            ))}
+                                        </div>
+                                    </CollapsibleSection>
+                                </div>
+                            ) : (
+                                <ProductFAQ
+                                    categorySlug={category}
+                                    locale={locale}
+                                    t={tFAQ}
+                                />
+                            )}
+                        </div>
+                    </div>
                 </div>
             </div>
 
             {/* "Why Choose" section removed — shortDescription already shown above + keyword pills = potential stuffing */}
 
             {/* Verified Customer Reviews Section */}
-            <div id="reviews" className="container mx-auto px-4 py-8 cv-auto scroll-mt-24">
+            <div id="reviews" tabIndex={-1} className="container mx-auto px-4 py-8 cv-auto scroll-mt-32 md:scroll-mt-40">
                 <VerifiedReviews
                     locale={locale}
                     initialReviews={initialReviews}

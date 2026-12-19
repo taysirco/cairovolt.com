@@ -102,6 +102,12 @@ const slim = products.map(p => {
             ...(v.isDefault ? { isDefault: true } : {}),
         }));
     }
+    if (Array.isArray(p.colorVariants) && p.colorVariants.length > 0) {
+        entry.colorVariants = p.colorVariants.map(cv => ({
+            id: cv.id,
+            sku: cv.sku,
+        }));
+    }
     return entry;
 });
 
@@ -133,6 +139,7 @@ export interface ClientCatalogProduct {
     translations: { en: { name: string }; ar: { name: string } };
     image?: { url: string; alt: string };
     variants?: ClientCatalogVariant[];
+    colorVariants?: Array<{ id: string; sku: string }>;
 }
 
 export const clientCatalog: ClientCatalogProduct[] = `;

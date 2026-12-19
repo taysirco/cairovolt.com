@@ -29,7 +29,6 @@ export const ORGANIZATION_SAME_AS: readonly string[] = [
     'https://cairovoltcom.substack.com',
     'https://dev.to/ahmed_fe8ba0bcbc449dcec06',
     'https://medium.com/@cairovolt.com',
-    'https://mastodon.social/@CairoVolt',
     'https://cairovolt.gumroad.com',
     'https://linktr.ee/cairovolt',
     'https://hackaday.io/cairovolt123',

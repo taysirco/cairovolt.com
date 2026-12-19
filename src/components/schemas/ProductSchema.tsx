@@ -7,6 +7,7 @@ import { getCairoVoltWarrantyPolicy } from '@/lib/warranty-policy';
 import { getBrandRelationshipLabel, isOfficialDistributorBrand } from '@/lib/distributor-status';
 import { FREE_SHIPPING_THRESHOLD } from '@/lib/shipping';
 import { arSpecLabel } from '@/lib/spec-labels-ar';
+import type { ProductColorVariant } from '@/lib/static-products';
 import {
     getGtinSchemaProperty,
     getMerchantGtin,
@@ -32,6 +33,7 @@ interface ProductSchemaProps {
         gtin13?: string;
         mpn?: string;
         images: Array<{ url: string; alt: string; width?: number; height?: number }>;
+        colorVariants?: ProductColorVariant[];
         translations: {
             en: { name: string; description: string; shortDescription?: string };
             ar: { name: string; description: string; shortDescription?: string };
@@ -427,7 +429,9 @@ export function ProductSchema({ product, locale, aggregateRating, reviews, speci
                     : item.name,
             })),
         }),
-        offers: {
+    };
+
+    const baseOffer = {
             '@type': 'Offer',
             url: productUrl,
             priceCurrency: 'EGP',
@@ -538,7 +542,9 @@ export function ProductSchema({ product, locale, aggregateRating, reviews, speci
                     }
                     : {};
             })(),
-        },
+    };
+
+    const ratingAndReviews = {
         // Dynamic Aggregate Rating - ONLY included if real reviews exist
         // Ensures aggregate ratings are strictly tied to localized verified reviews.
         ...(aggregateRating && {
@@ -550,20 +556,6 @@ export function ProductSchema({ product, locale, aggregateRating, reviews, speci
                 worstRating: aggregateRating.worstRating,
             },
         }),
-        // Individual reviews are included only when supplied by the verified-review
-        // source AND an aggregateRating exists to accompany them.
-        //
-        // Google: "If you include multiple individual reviews, also include an
-        // aggregate rating of the individual reviews." calculateVerifiedAggregateRating
-        // deliberately withholds an aggregate below 3 reviews (2 ratings is not a
-        // meaningful average), so a product with 1-2 reviews used to emit review[]
-        // with no aggregateRating — the Rich Results Test failed those as
-        // "Review snippets: N invalid items detected".
-        //
-        // Gating both on the same condition keeps the markup internally consistent:
-        // either the product has enough verified reviews to carry a rating, or it
-        // publishes neither. The reviews still render on the page for shoppers;
-        // only the structured data waits until the aggregate is honest.
         ...(aggregateRating && reviews && reviews.length > 0 && {
             review: reviews.map(r => ({
                 '@type': 'Review',
@@ -611,10 +603,64 @@ export function ProductSchema({ product, locale, aggregateRating, reviews, speci
         }),
     };
 
+    // Emit schema.org/ProductGroup when the product carries >= 2 real stocked
+    // color variants, matching Google's Product Variants specification so each
+    // color shares the parent ratings/reviews while carrying its own SKU/color.
+    const hasColorGroup = Array.isArray(product.colorVariants) && product.colorVariants.length >= 2;
+    const outputSchema = hasColorGroup
+        ? {
+            '@context': 'https://schema.org',
+            '@type': 'ProductGroup',
+            '@id': `${productUrl}#product`,
+            productGroupID: schema.mpn || schema.sku,
+            name: schema.name,
+            description: schema.description,
+            url: productUrl,
+            brand: schema.brand,
+            variesBy: ['https://schema.org/color'],
+            ...(schema.alternateName ? { alternateName: schema.alternateName } : {}),
+            ...(schema.sameAs ? { sameAs: schema.sameAs } : {}),
+            ...(schema.image ? { image: schema.image } : {}),
+            ...(schema.additionalProperty ? { additionalProperty: schema.additionalProperty } : {}),
+            hasVariant: product.colorVariants!.map((cv) => {
+                const colorLabel = isArabic ? cv.label.ar : cv.label.en;
+                const rawImgUrl = (cv.imageIndex !== undefined && product.images?.[cv.imageIndex]?.url)
+                    ? product.images[cv.imageIndex].url
+                    : product.images?.[0]?.url;
+                const variantImgUrl = rawImgUrl
+                    ? (/^https?:\/\//i.test(rawImgUrl) ? rawImgUrl : `${baseUrl}${rawImgUrl}`)
+                    : undefined;
+                return {
+                    '@type': 'Product',
+                    '@id': `${productUrl}#variant-${cv.id}`,
+                    name: `${productDisplayName} — ${colorLabel}`,
+                    description: schema.description,
+                    sku: cv.sku,
+                    color: colorLabel,
+                    // Only assert the verified parent GTIN/MPN on the default stocked
+                    // variant rather than duplicating unverified codes across colors.
+                    ...(cv.isDefault && schema.mpn ? { mpn: schema.mpn } : {}),
+                    ...(cv.isDefault ? getGtinSchemaProperty(gtin) : {}),
+                    ...(variantImgUrl ? { image: variantImgUrl } : {}),
+                    offers: {
+                        ...baseOffer,
+                        url: `${productUrl}?color=${encodeURIComponent(cv.id)}`,
+                        sku: cv.sku,
+                    },
+                };
+            }),
+            ...ratingAndReviews,
+        }
+        : {
+            ...schema,
+            offers: baseOffer,
+            ...ratingAndReviews,
+        };
+
     return (
         <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(outputSchema) }}
         />
     );
 }

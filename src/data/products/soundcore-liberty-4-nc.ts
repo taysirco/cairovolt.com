@@ -7,11 +7,33 @@ export const soundcore_liberty_4_nc = {
     gtin: "0194644133986",
     gtin13: "0194644133986",
     mpn: "A3947",
-    price: 2745,
+    price: 2945,
     originalPrice: 3300,
     stock: 1176,
     featured: true,
     status: "active",
+    colorVariants: [
+        {
+            id: "black",
+            label: { en: "Black", ar: "أسود" },
+            hex: "#171717",
+            sku: "SH09-BLK",
+            imageIndex: 0,
+            isDefault: true,
+        },
+        {
+            id: "navy-blue",
+            label: { en: "Navy Blue", ar: "كحلي" },
+            hex: "#1E2942",
+            sku: "SH09-NVY",
+        },
+        {
+            id: "white",
+            label: { en: "White", ar: "أبيض" },
+            hex: "#F3F4F6",
+            sku: "SH09-WHT",
+        },
+    ],
 
     images: [
             { id: "img_2", url: "/products/anker/soundcore-liberty-4-nc/soundcore-liberty-4-nc-features-angle-cairovolt.webp", alt: "\u0633\u0645\u0627\u0639\u0629 \u0633\u0627\u0648\u0646\u062f\u0643\u0648\u0631 \u0644\u064a\u0628\u0631\u062a\u064a 4 NC \u0644\u0627\u0633\u0644\u0643\u064a\u0629 \u0639\u0632\u0644 \u0636\u0648\u0636\u0627\u0621 - A3947 - \u0643\u0627\u064a\u0631\u0648 \u0641\u0648\u0644\u062a", order: 0, isPrimary: true, width: 1080, height: 1080 },
@@ -68,8 +90,8 @@ export const soundcore_liberty_4_nc = {
                 "IPX4 Splash-Resistant Earbuds (buds only)",
                 "18-Month Written CairoVolt Store Warranty & Cash on Delivery in Egypt"
             ],
-            metaTitle: "Anker Soundcore Liberty 4 NC Price in Egypt (A3947) | CairoVolt",
-            metaDesc: "Buy Anker Soundcore Liberty 4 NC (A3947) in Egypt from official distributor CairoVolt: Adaptive ANC 2.0, LDAC, up to 50h battery, 18-month warranty & COD.",
+            metaTitle: "Soundcore Liberty 4 NC Price in Egypt: 2,945 EGP | CairoVolt",
+            metaDesc: "Buy Anker Soundcore Liberty 4 NC (A3947) at 2,945 EGP in Egypt (below 3,300+ retail): Adaptive ANC 2.0, LDAC, Black/Navy/White, 18-mo warranty & COD.",
             faqs: [
                 {
                     question: "Should I buy Soundcore Liberty 4 NC or Soundcore R50i NC in Egypt?",
@@ -145,8 +167,8 @@ export const soundcore_liberty_4_nc = {
                 "مقاومة رذاذ IPX4 للسماعات فقط",
                 "ضمان متجر كايرو فولت المكتوب 18 شهرًا والدفع عند الاستلام في مصر"
             ],
-            metaTitle: "سعر سماعة انكر ساوندكور Liberty 4 NC في مصر (A3947) | كايرو فولت",
-            metaDesc: "اطلب سماعة انكر ساوندكور Liberty 4 NC (A3947) الأصلية من كايرو فولت (موزع رسمي): عزل تكيفي، LDAC، بطارية حتى 50 ساعة، ضمان 18 شهرًا ودفع عند الاستلام.",
+            metaTitle: "سعر سماعة انكر Liberty 4 NC في مصر 2,945 ج | كايرو فولت",
+            metaDesc: "سماعة انكر ساوندكور Liberty 4 NC (A3947) بسعر 2,945 ج في مصر (أرخص من السوق): عزل تكيفي، LDAC، أسود/كحلي/أبيض، ضمان 18 شهرًا والدفع عند الاستلام.",
             faqs: [
                 {
                     question: "أشتري ساوندكور Liberty 4 NC أم R50i NC في مصر؟",
