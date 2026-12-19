@@ -44,7 +44,7 @@ export const showcaseProducts: ShowcaseProduct[] = [
     slug: 'soundcore-liberty-4-nc',
     name: { en: 'Soundcore Liberty 4 NC', ar: 'ساوندكور ليبرتي 4 NC' },
     image: '/products/anker/soundcore-liberty-4-nc/soundcore-liberty-4-nc-features-angle-cairovolt-thumb.webp',
-    price: 2945,
+    price: 2745,
     originalPrice: 3300,
     brand: 'Soundcore',
     badge: { en: 'Adaptive ANC', ar: 'عزل تكيفي ANC' },

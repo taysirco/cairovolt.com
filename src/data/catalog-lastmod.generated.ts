@@ -153,8 +153,8 @@ export const CATALOG_LASTMOD: Record<string, CatalogLastmodEntry> = {
         "lastmod": "2026-11-26T12:26:00.000Z"
     },
     "anker-soundcore-r50i-nc": {
-        "hash": "2e04c2e30e200d17bb7b90894dde787cad44357c",
-        "lastmod": "2026-11-28T00:33:41.000Z"
+        "hash": "f5c93d51e2a12f8fead724687f86ddff9ec1c432",
+        "lastmod": "2026-12-19T15:43:47.000Z"
     },
     "anker-ultra-soft-usb-c-240w-cable": {
         "hash": "bda4471a461db416b0737e7cae5d664565e17298",
@@ -397,16 +397,16 @@ export const CATALOG_LASTMOD: Record<string, CatalogLastmodEntry> = {
         "lastmod": "2026-11-26T12:26:00.000Z"
     },
     "soundcore-liberty-3-pro": {
-        "hash": "e046a4d69ee1ea9c573ae9d36d7db5c1e2d7685f",
-        "lastmod": "2026-11-26T12:26:00.000Z"
+        "hash": "b496f62de4fec26506e4ca0cab023df768dd59fe",
+        "lastmod": "2026-12-19T15:43:47.000Z"
     },
     "soundcore-liberty-4-nc": {
-        "hash": "43cbc16475216e42f54f5f01df9448b14303121b",
-        "lastmod": "2026-11-27T23:10:03.000Z"
+        "hash": "023ba8a3fe39ebde340f0e0139783892cd60440b",
+        "lastmod": "2026-12-19T15:43:47.000Z"
     },
     "soundcore-liberty-4-pro": {
-        "hash": "50cce0e81bff201e072bbd993b3d1070ae2cc9ec",
-        "lastmod": "2026-11-26T12:26:00.000Z"
+        "hash": "8eea807963d5d040f609149c20681ec3f538c7f0",
+        "lastmod": "2026-12-19T15:43:47.000Z"
     },
     "soundcore-liberty-5": {
         "hash": "3822c7e61146b1307d16afab7a3e40223f79215c",
@@ -469,8 +469,8 @@ export const CATALOG_LASTMOD: Record<string, CatalogLastmodEntry> = {
         "lastmod": "2026-11-25T14:16:25.000Z"
     },
     "soundcore-r60i-nc": {
-        "hash": "30deb8ff6e86012ca722a83cdeb738df17aad874",
-        "lastmod": "2026-11-26T12:26:00.000Z"
+        "hash": "4a1617dbeaa5d235ff2189a4346d054fc89457bf",
+        "lastmod": "2026-12-19T15:43:47.000Z"
     },
     "soundcore-rave-3-speaker": {
         "hash": "1750503396ce02e84e3eb8a563d5b531b7a329a8",

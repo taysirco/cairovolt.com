@@ -1358,7 +1358,7 @@ export const clientCatalog: ClientCatalogProduct[] = [
         "sku": "SH09",
         "brand": "Soundcore",
         "categorySlug": "audio",
-        "price": 2945,
+        "price": 2745,
         "originalPrice": 3300,
         "stock": 1176,
         "featured": true,
