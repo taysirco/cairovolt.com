@@ -2430,7 +2430,7 @@ export const clientCatalog: ClientCatalogProduct[] = [
         "sku": "SH31",
         "brand": "Soundcore",
         "categorySlug": "audio",
-        "price": 1924,
+        "price": 1650,
         "originalPrice": 2199,
         "stock": 427,
         "featured": false,
@@ -2446,7 +2446,17 @@ export const clientCatalog: ClientCatalogProduct[] = [
         "image": {
             "url": "/products/anker/soundcore-r60i-nc/soundcore-r60i-nc-main-view-cairovolt.webp",
             "alt": "Soundcore R60i NC D1202 ANC earbuds floating above closed charging case - CairoVolt"
-        }
+        },
+        "colorVariants": [
+            {
+                "id": "black",
+                "sku": "SH31-BLK"
+            },
+            {
+                "id": "white",
+                "sku": "SH31-WHT"
+            }
+        ]
     },
     {
         "slug": "joyroom-jr-x15-pro-stylus-pen",

@@ -13,14 +13,14 @@ export const soundcore_r60i_nc_detail: ProductDetail = {
             'Audio: 11mm titanium-coated drivers, LDAC Hi-Res certified (Android; iPhone falls back to AAC), plus SBC/AAC.',
             'Battery (manufacturer-listed): 10h buds / 50h with case ANC off — 8h / 40h ANC on; 10-min USB-C fast charge ≈ 3.5h playback.',
             '6-mic AI call processing, dual-device connection, Soundcore app EQ, and app-based AI translation claimed for 100+ languages (needs internet).',
-            'IP55-rated buds (dust + water jets, per Soundcore limits — case not rated); genuine stock with CairoVolt warranty and COD across Egypt.',
+            'IP55-rated buds (dust + water jets, per Soundcore limits — case not rated); stocked in Black & White with 18-month CairoVolt written store warranty and COD across Egypt.',
         ],
         ar: [
             'Soundcore R60i NC (موديل D1202 / sku SH31): ايربودز عزل ضوضاء اقتصادية — عزل تكيفي معلن من الشركة حتى 52dB ضمن شروط اختبار Soundcore.',
             'الصوت: درايفرات 11mm مطلية تيتانيوم، شهادة LDAC هاي-ريس (على أندرويد؛ الايفون بيشتغل AAC)، مع SBC/AAC.',
             'البطارية (حسب المعلن): 10 ساعات للسماعة / 50 مع العلبة بدون عزل — 8 / 40 مع العزل؛ شحنة USB-C سريعة 10 دقايق ≈ 3.5 ساعة تشغيل.',
             'معالجة مكالمات بـ6 مايكات AI، اتصال ثنائي بجهازين، إيكولايزر تطبيق Soundcore، وترجمة AI عبر التطبيق معلنة لأكتر من 100 لغة (محتاجة إنترنت).',
-            'السماعات مصنّفة IP55 (أتربة ورشاش مية ضمن شروط Soundcore — العلبة بدون تصنيف)؛ مخزون أصلي بضمان كايرو فولت ودفع عند الاستلام في كل مصر.',
+            'السماعات مصنّفة IP55 (أتربة ورشاش مية ضمن شروط Soundcore — العلبة بدون تصنيف)؛ متوفرة بالأسود والأبيض بضمان متجر كايرو فولت المكتوب 18 شهرًا والدفع عند الاستلام في كل مصر.',
         ],
     },
     localContext: {

@@ -7,12 +7,29 @@ export const soundcore_r60i_nc = {
     gtin: "",
     gtin13: "",
     mpn: "D1202",
-    price: 1924,
+    price: 1650,
     originalPrice: 2199,
     stock: 427,
     featured: false,
     status: "active",
     chargePort: "usb-c",   // manufacturer-stated charging interface
+    colorVariants: [
+        {
+            id: "black",
+            label: { en: "Black", ar: "أسود" },
+            hex: "#171717",
+            sku: "SH31-BLK",
+            imageIndex: 0,
+            isDefault: true,
+        },
+        {
+            id: "white",
+            label: { en: "White", ar: "أبيض" },
+            hex: "#F3F4F6",
+            sku: "SH31-WHT",
+            imageIndex: 9,
+        },
+    ],
 
     images: [
         { id: "img_1", url: "/products/anker/soundcore-r60i-nc/soundcore-r60i-nc-main-view-cairovolt.webp", alt: "Soundcore R60i NC D1202 ANC earbuds floating above closed charging case - CairoVolt", order: 0, isPrimary: true, width: 1080, height: 1080 },
@@ -60,15 +77,23 @@ export const soundcore_r60i_nc = {
 <div class="external-context">
     <p class="text-gray-700 text-sm">Full manufacturer specifications: <a href="https://www.soundcore.com/products/d1202-p31i-wirless-earbuds-with-anc" target="_blank" rel="nofollow noopener">official Soundcore product page (P31i/R60i NC)</a>.</p>
 </div>`,
-            features: ["Adaptive ANC rated up to 52dB (manufacturer-listed, conditions apply)", "11mm titanium-coated drivers with LDAC Hi-Res support", "Listed 10h/50h battery ANC off — 8h/40h ANC on, USB-C fast charge"],
-            metaTitle: "Soundcore R60i NC Egypt — 52dB ANC, LDAC, 50h | CairoVolt",
-            metaDesc: "Soundcore R60i NC in Egypt: manufacturer-listed adaptive ANC up to 52dB, 11mm drivers, LDAC Hi-Res, 50h with case, 6-mic calls, IP55. Genuine with CairoVolt warranty and COD.",
+            features: [
+                "Adaptive ANC rated up to 52dB (manufacturer-listed, conditions apply)",
+                "11mm titanium-coated drivers with LDAC Hi-Res Audio support (Android; AAC on iOS)",
+                "Listed 10h/50h battery ANC off — 8h/40h ANC on, 10-min USB-C fast charge ≈ 3.5h",
+                "6-mic AI call noise reduction & dual-device connection",
+                "IP55 dust & water-jet resistance (earbuds only; case not rated)",
+                "18-Month Written CairoVolt Store Warranty & Cash on Delivery in Egypt"
+            ],
+            metaTitle: "Anker Soundcore R60i NC Price in Egypt: 1,650 EGP | CairoVolt",
+            metaDesc: "Buy Anker Soundcore R60i NC (D1202) at 1,650 EGP from official distributor CairoVolt: 52dB ANC, LDAC, Black & White, 18-mo warranty & COD across Egypt.",
             faqs: [
                 { question: "What is the difference between the R60i NC and the R50i NC?", answer: "The <a href=\"/en/soundcore/audio/anker-soundcore-r50i-nc\">R50i NC</a> lists 42dB ANC, 10mm drivers, SBC/AAC and IP54. The R60i NC lists 52dB adaptive ANC, 11mm titanium-coated drivers, LDAC Hi-Res, 6 mics, IP55 and AI translation. The R50i NC keeps one unique trick — its phone-stand case — and costs less; the R60i NC is the better spec sheet everywhere else." },
                 { question: "Does LDAC work with iPhone?", answer: "No — iOS does not support LDAC, so iPhones use AAC, which still works fine. LDAC's higher-bitrate Hi-Res benefit applies on Android phones that support the codec; enable it in the phone's Bluetooth settings after pairing." },
                 { question: "How does the AI translation feature actually work?", answer: "It runs through the Soundcore app on your phone and needs an internet connection — the earbuds are the microphone and speaker, the processing happens in the app. Soundcore claims 100+ languages including Arabic. Treat it as a travel aid for simple exchanges, not an interpreter for anything critical." },
                 { question: "How long does the battery really last with ANC on?", answer: "Soundcore's own listed figures are 8 hours per charge and 40 hours with the case with ANC on, versus 10/50 with it off — measured under manufacturer test conditions at moderate volume. Louder listening, calls and LDAC all shorten that. A listed 10-minute charge gives roughly 3.5 hours." },
                 { question: "Can I use them at the gym or in the rain?", answer: "The buds carry an IP55 rating per Soundcore — protected against dust and low-pressure water jets, so sweat and rain are within scope. Swimming and showers are not, and the charging case has no rating at all: dry the buds before docking them." },
+                { question: "What warranty and colors are available for Soundcore R60i NC at CairoVolt?", answer: "CairoVolt is an official distributor of Anker and Soundcore in Egypt. Soundcore R60i NC (D1202) is stocked in <strong>Black</strong> and <strong>White</strong> and includes an <strong>18-month written CairoVolt store warranty</strong> with a printed warranty card (verifiable at <a href=\"/en/verify\">cairovolt.com/verify</a>), Cash on Delivery nationwide, and 14-day return eligibility for unopened packages under our <a href=\"/en/warranty\">warranty policy</a>." },
             ]
         },
         ar: {
@@ -101,20 +126,28 @@ export const soundcore_r60i_nc = {
 <div class="external-context">
     <p class="text-gray-700 text-sm">المواصفات الكاملة من المصنّع: <a href="https://www.soundcore.com/products/d1202-p31i-wirless-earbuds-with-anc" target="_blank" rel="nofollow noopener">صفحة المنتج الرسمية من Soundcore (P31i/R60i NC)</a>.</p>
 </div>`,
-            features: ["عزل تكيفي مصنّف حتى 52dB (معلن من الشركة وبشروط اختبارها)", "درايفرات 11mm مطلية تيتانيوم مع دعم LDAC هاي-ريس", "بطارية معلنة 10/50 ساعة بدون عزل — 8/40 مع العزل، وشحن سريع USB-C"],
-            metaTitle: "سعر Soundcore R60i NC في مصر | عزل 52dB وLDAC وبطارية 50 ساعة",
-            metaDesc: "سماعة Soundcore R60i NC في مصر: عزل تكيفي معلن حتى 52dB، درايفرات 11mm، LDAC هاي-ريس، 50 ساعة مع العلبة، 6 مايكات وIP55. أصلي بضمان كايرو فولت ودفع عند الاستلام.",
+            features: [
+                "عزل تكيفي مصنّف حتى 52dB (معلن من الشركة وبشروط اختبارها)",
+                "درايفرات 11mm مطلية تيتانيوم مع دعم LDAC هاي-ريس (أندرويد؛ وAAC للآيفون)",
+                "بطارية معلنة 10/50 ساعة بدون عزل — 8/40 مع العزل، وشحن سريع 10 دقايق ≈ 3.5 ساعة",
+                "6 مايكات مع معالجة AI للمكالمات واتصال ثنائي بجهازين",
+                "مقاومة IP55 للأتربة ورشاش المياه (للسماعات فقط؛ العلبة غير مصنفة)",
+                "ضمان متجر كايرو فولت المكتوب لمدة 18 شهرًا والدفع عند الاستلام في مصر"
+            ],
+            metaTitle: "سعر ايربودز انكر ساوندكور R60i NC في مصر 1,650 ج | كايرو فولت",
+            metaDesc: "ايربودز انكر ساوندكور R60i NC (D1202) بسعر 1,650 ج من الموزع الرسمي كايرو فولت: عزل 52dB وLDAC، ألوان أسود وأبيض، ضمان 18 شهرًا والدفع عند الاستلام.",
             faqs: [
                 { question: "إيه الفرق بينها وبين R50i NC؟", answer: "<a href=\"/soundcore/audio/anker-soundcore-r50i-nc\">R50i NC</a> معلن ليها عزل 42dB ودرايفر 10mm وكودكات SBC/AAC وتصنيف IP54. الـR60i NC معلن ليها عزل تكيفي 52dB ودرايفرات 11mm تيتانيوم وLDAC هاي-ريس و6 مايكات وIP55 وترجمة AI. الـR50i NC محتفظة بقفشة واحدة مالهاش زيها — علبتها اللي فيها حامل موبايل — وأرخص؛ الـR60i NC أقوى في كل باقي الورقة." },
                 { question: "خاصية LDAC هتشتغل مع الايفون؟", answer: "لأ — نظام iOS مش بيدعم LDAC، فالايفون هيشتغل بكودك AAC وده شغال كويس. فايدة LDAC بجودتها العالية بتظهر على موبايلات أندرويد الداعمة للكودك؛ فعّله من إعدادات البلوتوث في الموبايل بعد التوصيل." },
                 { question: "الترجمة الفورية بتشتغل إزاي بالظبط؟", answer: "بتشتغل من خلال تطبيق Soundcore على موبايلك ومحتاجة اتصال إنترنت — السماعة هي المايك والسماعة، والمعالجة بتحصل في التطبيق. الشركة بتعلن دعم أكتر من 100 لغة من ضمنهم العربية. اعتبرها مساعد سفر للجمل البسيطة، مش مترجم فوري لحاجة مصيرية." },
                 { question: "البطارية بتقعد قد إيه فعلًا مع العزل شغال؟", answer: "أرقام Soundcore المعلنة نفسها: 8 ساعات للشحنة و40 ساعة مع العلبة والعزل شغال، مقابل 10/50 وهو مقفول — مقاسة بشروط اختبار الشركة على صوت متوسط. الصوت العالي والمكالمات وLDAC كلهم بيقصّروا المدة. وشحنة معلنة 10 دقايق بتدي حوالي 3.5 ساعة." },
                 { question: "ينفع ألبسها في الجيم أو تحت المطر؟", answer: "السماعات نفسها مصنّفة IP55 حسب Soundcore — حماية من الأتربة ورشاش المية منخفض الضغط، يعني العرق والمطر ضمن النطاق. السباحة والدش لأ، وعلبة الشحن مالهاش تصنيف أصلًا: نشّف السماعات كويس قبل ما ترجّعها العلبة." },
+                { question: "ما هي الألوان المتوفرة ومدة ضمان Soundcore R60i NC لدى كايرو فولت؟", answer: "كايرو فولت موزع رسمي لانكر وساوندكور في مصر. سماعة Soundcore R60i NC (D1202) متوفرة باللونين <strong>الأسود</strong> و<strong>الأبيض</strong> وتصلك بـ<strong>ضمان متجر كايرو فولت المكتوب لمدة 18 شهرًا</strong> مع كرت ضمان مطبوع (قابل للتحقق عبر <a href=\"/verify\">cairovolt.com/verify</a>)، والدفع عند الاستلام لجميع المحافظات و14 يومًا للاسترجاع للعبوة غير المفتوحة وفق <a href=\"/warranty\">سياسة الضمان</a>." },
             ]
         }
     },
 
-    meta: { keywords: "r60i, soundcore r60i nc, r60i nc, سماعة ساوندكور r60i, ايربودز ساوندكور r60i nc, سعر soundcore r60i nc في مصر, soundcore r60i nc egypt, سماعة r60i nc, ساوندكور r60i, soundcore p31i, ايربودز ساوندكور", mainTerm: "soundcore r60i nc" },
+    meta: { keywords: "r60i, soundcore r60i nc, anker soundcore r60i nc, anker airpods r60i nc, r60i nc, سماعة ساوندكور r60i, سماعة انكر r60i nc, ايربودز انكر r60i nc, ايربودز ساوندكور r60i nc, سعر soundcore r60i nc في مصر, سعر ايربودز انكر r60i nc في مصر, soundcore r60i nc egypt, سماعة r60i nc, ساوندكور r60i, soundcore p31i, ايربودز ساوندكور", mainTerm: "soundcore r60i nc" },
 
     expertOpinion: {
         en: "The R60i NC suits commuters who want the biggest listed ANC number and LDAC support under 2,000 EGP, upgrading from the R50i line without reaching Liberty prices. Its differentiator is pairing a 52dB manufacturer-rated adaptive ANC with Hi-Res LDAC at a budget-class price.",
