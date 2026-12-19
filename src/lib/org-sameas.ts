@@ -35,6 +35,9 @@ export const ORGANIZATION_SAME_AS: readonly string[] = [
     'https://hackaday.io/cairovolt123',
     'https://500px.com/p/cairovoltcom',
     'https://about.me/cairovolt123',
+    'https://www.kaggle.com/cairovolt123',
+    'https://issuu.com/cairovolt123',
+    'https://observablehq.com/@cairovolt123',
 ];
 
 export interface ProductEntityMeta {
