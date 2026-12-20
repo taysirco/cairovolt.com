@@ -99,6 +99,62 @@ export default async function LabPage({ params }: Props) {
             { href: '/en/earbuds', title: 'Bluetooth audio', body: 'Compare codecs, noise control, battery, and compatibility.' },
         ];
 
+    const openDataMirrors = isArabic
+        ? [
+            {
+                href: 'https://doi.org/10.7910/DVN/ZQ04RV',
+                label: 'Harvard Dataverse (DOI: 10.7910/DVN/ZQ04RV)',
+                desc: 'حزمة بيانات تكرار اختبارات سماعات ساوندكور العازلة للضوضاء (CSV / JSON) بترخيص CC BY 4.0.',
+            },
+            {
+                href: 'https://data.mendeley.com/datasets/dpcz56bv4k/1',
+                label: 'Mendeley Data (Elsevier Repository)',
+                desc: 'سجل قياسات البطارية ومنحنيات الشحن الفعلي لسماعات Soundcore Liberty 4 NC وR50i NC.',
+            },
+            {
+                href: 'https://figshare.com/articles/dataset/Untitled_Item/35440399',
+                label: 'Figshare Open Research Dataset',
+                desc: 'نسخة بحثية مؤرشفة لجداول القياس المعملي وسحب الطاقة على جهد 5 فولت.',
+            },
+            {
+                href: 'https://soundcore-anc-earbuds-docs.readthedocs.io/en/latest/',
+                label: 'Read the Docs — توثيق سماعات Soundcore ANC',
+                desc: 'دليل فني مفتوح يوثق منهجية القياس، الأكواد الصوتية (LDAC/AAC)، والمواصفات المعلنة للموديلات.',
+            },
+            {
+                href: 'https://cairovolt-2.gitbook.io/cairovolt-docs/',
+                label: 'GitBook — المرجع الهندسي لمختبر كايرو فولت',
+                desc: 'توثيق حي ومحدّث لملفات الاختبار المعملي ومقارنات الطاقة والصوتيات.',
+            },
+        ]
+        : [
+            {
+                href: 'https://doi.org/10.7910/DVN/ZQ04RV',
+                label: 'Harvard Dataverse (DOI: 10.7910/DVN/ZQ04RV)',
+                desc: 'CC BY 4.0 open replication dataset (CSV / JSON) for Soundcore ANC earbuds bench telemetry.',
+            },
+            {
+                href: 'https://data.mendeley.com/datasets/dpcz56bv4k/1',
+                label: 'Mendeley Data (Elsevier Repository)',
+                desc: 'Archived battery discharge and 5V charging records for Soundcore Liberty 4 NC & R50i NC.',
+            },
+            {
+                href: 'https://figshare.com/articles/dataset/Untitled_Item/35440399',
+                label: 'Figshare Open Research Dataset',
+                desc: 'Permanent open-access research archive hosting raw bench tables and power draw readings.',
+            },
+            {
+                href: 'https://soundcore-anc-earbuds-docs.readthedocs.io/en/latest/',
+                label: 'Read the Docs — Soundcore ANC Earbuds Technical Docs',
+                desc: 'Structured open technical manual covering measurement methodology, LDAC/AAC codecs, and model specs.',
+            },
+            {
+                href: 'https://cairovolt-2.gitbook.io/cairovolt-docs/',
+                label: 'GitBook — CairoVolt Lab Documentation Mirror',
+                desc: 'Public engineering documentation mirror covering lab methodology and audio power benchmarks.',
+            },
+        ];
+
     const guideLinks = isArabic
         ? [
             { href: '/blog/pd-qc-pps-fast-charging-abbreviations-explained', title: 'شرح PD وPPS وQC' },
@@ -284,6 +340,36 @@ export default async function LabPage({ params }: Props) {
                             </Link>
                         ))}
                     </div>
+                </div>
+            </section>
+
+            <section className="border-t border-slate-200 py-12 dark:border-slate-800 md:py-16">
+                <div className="container mx-auto max-w-5xl px-4">
+                    <h2 className="text-2xl font-black md:text-3xl">
+                        {isArabic ? 'أرشيفات البيانات والتوثيق المفتوحة' : 'Open Data & Documentation Mirrors'}
+                    </h2>
+                    <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-600 dark:text-slate-300">
+                        {isArabic
+                            ? 'لضمان الشفافية وإمكانية المراجعة المستقلة، نودع نسخاً مفتوحة من جداول القياس والتوثيق الفني في مستودعات بيانات وتوثيق عامة:'
+                            : 'For transparency and independent verification, open-access copies of our bench tables and technical manuals are archived on public repositories:'}
+                    </p>
+                    <ul className="mt-6 grid gap-4 sm:grid-cols-2 list-none p-0">
+                        {openDataMirrors.map(item => (
+                            <li key={item.href} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 dark:border-slate-800 dark:bg-slate-900/60">
+                                <a
+                                    href={item.href}
+                                    target="_blank"
+                                    rel="nofollow noopener noreferrer"
+                                    className="font-bold text-blue-700 underline-offset-4 hover:underline dark:text-blue-300"
+                                >
+                                    {item.label}
+                                </a>
+                                <p className="mt-1.5 text-sm leading-6 text-slate-600 dark:text-slate-300">
+                                    {item.desc}
+                                </p>
+                            </li>
+                        ))}
+                    </ul>
                 </div>
             </section>
 
