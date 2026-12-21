@@ -38,7 +38,7 @@ env:
       - RUNTIME
 
   - variable: CRM_WEBHOOK_URL
-    value: https://crm--my-crm-bfac7.asia-southeast1.hosted.app/api/webhook/new-lead
+    value: https://api.cairovolt.com/api/webhook/new-lead
     availability:
       - RUNTIME
 
