@@ -4,7 +4,7 @@ export const anker_original_website_verify_barcode_guide: BlogArticle = {
     slug: 'anker-original-website-verify-barcode-guide',
     category: 'how-to',
     publishDate: '2026-07-12T14:00:00+02:00',
-    modifiedDate: '2026-10-04',
+    modifiedDate: '2026-12-23',
     readingTime: 7,
     relatedProducts: [
         'anker-a2741-charger-30w',
@@ -51,7 +51,7 @@ export const anker_original_website_verify_barcode_guide: BlogArticle = {
                     answer: 'رقم الموديل (Model Number) بيعرّف نوع المنتج ونفسه لكل الوحدات من نفس النوع — مثلاً A2147 هو شاحن انكر 511 Nano 3 بقدرة 30W. الرقم التسلسلي (Serial Number) فريد لكل وحدة. الاتنين بيفيدوا في فحص الاستدعاء والضمان، لكن التحقق من الأصالة على anker.com/verify بيتم بكود الأمان اللي على العلبة، مش بأي منهم.',
                 },
             ],
-            content: `<p>هل اشتريت شاحن انكر أو باور بانك أو سماعة لاسلكية جديدة من السوق وتريد التأكد بضمان 100% أن هذا المنتج أصلي وليس تقليداً صينياً رديئاً قد يضر ببطارية هاتفك؟ توفر شركة Anker العالمية نظاماً ذكياً ورسمياً على موقعها الإلكتروني يتيح للمستهلكين التحقق من أصالة المنتجات المبيعة في المحلات باستخدام كود الأمان الموجود على العلبة. في هذا الدليل التقني الشامل، سنشرح لك خطوة بخطوة وبالتفصيل المصور كيفية فحص المنتج، وماذا تعني الرسائل المختلفة لنتائج الفحص، وكيف تتجنب حيل المقلدين المتقدمة التي تحاول خداع أنظمة التحقق الرقمية. التركيز هنا على خطوات الموقع الرسمي بالتفصيل من أول خطوة لآخر نتيجة.</p>
+            content: `<p>هل اشتريت شاحن انكر أو باور بانك أو سماعة لاسلكية جديدة من السوق وتريد التأكد أن هذا المنتج أصلي؟ توفر شركة Anker العالمية نظاماً ذكياً ورسمياً على موقعها الإلكتروني يتيح للمستهلكين التحقق من أصالة المنتجات المبيعة في المحلات باستخدام كود الأمان الموجود على العلبة. في هذا الدليل التقني الشامل، سنشرح لك خطوة بخطوة وبالتفصيل المصور كيفية فحص المنتج، وماذا تعني الرسائل المختلفة لنتائج الفحص، وكيف تتجنب حيل المقلدين المتقدمة التي تحاول خداع أنظمة التحقق الرقمية. التركيز هنا على خطوات الموقع الرسمي بالتفصيل من أول خطوة لآخر نتيجة.</p>
 
 <p>لو لسه مش لاقي الرقم نفسه على منتجك، راجع الأول <a href="/blog/anker-serial-number-location-format-explained">مكان السيريال نمبر في منتجات انكر وصيغته الصحيحة</a>، ولو عايز الصورة الكاملة لكل طرق التمييز راجع <a href="/blog/how-to-identify-original-anker">الدليل الشامل لمعرفة انكر الأصلي بـ5 طرق</a>.</p>
 
@@ -166,9 +166,9 @@ export const anker_original_website_verify_barcode_guide: BlogArticle = {
 
 <p>صفحة anker.com/verify بتقولك لو الكود بيتفحص لأول مرة، أو لو اتفحص قبل كده وبتعرض تاريخ الفحص السابق. لو اشتريت منتج جديد علبته مقفولة وظهرلك إن الكود اتفحص قبل كده في تاريخ مش تاريخك، ده سبب كافي إنك تسأل البائع قبل الاستخدام.</p>
 
-<h3>الفحص البصري للمنفذ الداخلي ودبابيس الكهرباء</h3>
+<h3>الفحص البصري: علامات تحذير مش دليل</h3>
 
-<p>الشواحن الأصلية من Anker بتهتم بأدق التفاصيل الهندسية. لو بصيت داخل منفذ USB-C للشاحن الأصلي، هتلاقي نقط التلامس النحاسية مرتبة بدقة شديدة ومطلية بمواد مقاومة للأكسدة والتآكل، والبلاستيك الداخلي ناعم وخالي من أي زوائد. في التقليد، غالباً هتلاقي نقط التلامس معوجة أو مش متساوية، والبلاستيك رديء وفيه بقايا قص عشوائي. كمان دبابيس الكهرباء (الفيشة) في الشاحن الأصلي بتكون صلبة ومستقيمة ومطابقة للمواصفات القياسية، بينما في المقلد بتكون الدبابيس خفيفة وممكن تتلوي بسهولة أو تعمل شرارة كهربائية في البريزة بسبب سوء التوصيل.</p>
+<p>قارن الموديل وأرقام الخرج المطبوعة على الجهاز بصفحة نفس الموديل، ودوّر على أخطاء في الكتابة، واتأكد إن سنون الفيشة ثابتة والكابل بيدخل المنفذ من غير لعب. أي مشكلة هنا سبب إنك تسأل البائع. بس الشكل السليم لوحده مش بيثبت إن المنتج أصلي.</p>
 
 <h3>اشتري من بائع بفاتورة وضمان مكتوب</h3>
 
@@ -324,9 +324,9 @@ export const anker_original_website_verify_barcode_guide: BlogArticle = {
 
 <p>Anker's page tells you whether the code is being checked for the first time, or whether it was checked before and on which date. If you bought a new, sealed product and the page says the code was already checked on a date that was not yours, that is reason enough to ask the seller before using it.</p>
 
-<h3>Visual Hardware Inspection: Inside the Port and Pins</h3>
+<h3>Visual Inspection: Warning Signs, Not Proof</h3>
 
-<p>Genuine Anker charging hardware is engineered with precise quality control. If you look closely inside the USB-C port of an original Anker charger, you will find perfectly aligned copper contact pins that are cleanly gold-plated or treated to prevent oxidization. The surrounding internal plastic is completely smooth with no jagged edges. In counterfeit chargers, the internal pins are often crooked or misaligned, and the plastic molding shows rough cuts. Furthermore, the metal electrical wall prongs on genuine chargers are durable, straight, and compliant with safety specifications, whereas counterfeits use cheap, lightweight metals that easily bend or create dangerous electrical sparks when plugged in.</p>
+<p>Compare the model and output figures printed on the device with the page for that exact model, look for spelling mistakes, and check that the plug pins are firm and the cable fits the port without play. Any problem here is a reason to question the seller. A tidy appearance alone does not prove the product is genuine.</p>
 
 <h3>Buy From a Seller With an Invoice and a Written Warranty</h3>
 

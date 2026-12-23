@@ -4,7 +4,7 @@ export const iphone_original_charger_price_egypt_warranty: BlogArticle = {
     slug: 'iphone-original-charger-price-egypt-warranty',
     category: 'buying-guide',
     publishDate: '2026-07-05T18:37:00+02:00',
-    modifiedDate: '2026-10-04',
+    modifiedDate: '2026-12-23',
     readingTime: 9,
     relatedProducts: [
       'anker-powerport-20w',
@@ -184,7 +184,7 @@ export const iphone_original_charger_price_egypt_warranty: BlogArticle = {
 <ul>
 <li><strong>شاحن واحد لكل أجهزتك:</strong> نفس الكابل بيشحن ايفون وسامسونج ولابتوب وتابلت وسماعات</li>
 <li><strong>نفس سرعة الشحن مش أسرع:</strong> ايفونات Lightning (12-14) بتشحن أصلاً بسرعة 20-27W (الـ Pro Max بيوصل ~27W) — نفس iPhone 15+ بـ USB-C، فالانتقال لـ USB-C وحّد المنفذ بس مرفعش سرعة الشحن (الـ 18W كان بس في جيل iPhone 8-11 القديم)</li>
-<li><strong>كابلات أرخص:</strong> كابلات USB-C الأصلية أرخص بكتير من كابلات Lightning — <a href="/anker/cables/anker-a8050-usb-c-cable" style="color:#2563eb;font-weight:600;">كابل Anker USB-C</a> بـ ~745 جنيه مقابل 1,000+ لكابل Apple Lightning الأصلي</li>
+<li><strong>كابلات أرخص:</strong> كابلات USB-C الأصلية أرخص بكتير من كابلات Lightning — <a href="/anker/cables/anker-powerline-usb-c-usb-c" style="color:#2563eb;font-weight:600;">كابل انكر باورلاين 3</a> بـ {{price:anker-powerline-usb-c-usb-c}} جنيه مقابل 1,000+ لكابل Apple Lightning الأصلي</li>
 <li><strong>توافق عالمي:</strong> USB-C معيار عالمي مفتوح — مش محتكر من Apple</li>
 </ul>
 
@@ -387,7 +387,7 @@ export const iphone_original_charger_price_egypt_warranty: BlogArticle = {
 <ul>
 <li><strong>One charger for all devices:</strong> The same cable charges iPhone, Samsung, laptop, tablet, and earbuds</li>
 <li><strong>Same charging speed, not faster:</strong> Lightning iPhones (12-14) already fast-charge at 20-27W (Pro Max peaks ~27W) — the same as USB-C iPhone 15+, so switching to USB-C standardized the connector rather than raising charging speed (18W was only the older iPhone 8-11 era)</li>
-<li><strong>Cheaper cables:</strong> Genuine USB-C cables are much cheaper than Lightning — an <a href="/en/anker/cables/anker-a8050-usb-c-cable" style="color:#2563eb;font-weight:600;">Anker USB-C cable</a> costs ~745 EGP vs 1,000+ for a genuine Apple Lightning cable</li>
+<li><strong>Cheaper cables:</strong> Genuine USB-C cables are much cheaper than Lightning — an <a href="/en/anker/cables/anker-powerline-usb-c-usb-c" style="color:#2563eb;font-weight:600;">Anker PowerLine III cable</a> costs {{price:anker-powerline-usb-c-usb-c}} EGP vs 1,000+ for a genuine Apple Lightning cable</li>
 <li><strong>Universal compatibility:</strong> USB-C is an open global standard — not proprietary to Apple</li>
 </ul>
 

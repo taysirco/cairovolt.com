@@ -5,7 +5,7 @@ export const chargers_hajj_umrah_saudi_arabia_essentials: BlogArticle = {
     slug: 'chargers-hajj-umrah-saudi-arabia-essentials',
     category: 'buying-guide',
     publishDate: '2026-06-13',
-    modifiedDate: '2026-10-04',
+    modifiedDate: '2026-12-23',
     readingTime: 9,
     relatedProducts: [
         "anker-zolo-a110e-20000",
@@ -135,7 +135,7 @@ export const chargers_hajj_umrah_saudi_arabia_essentials: BlogArticle = {
 
 <p>كابل واحد مش كفاية. خد <strong>كابلين على الأقل</strong>: واحد USB-C قصير (30cm) للباور بانك في الجيب، وواحد USB-C طويل (1.8م) للشحن في الفندق أو المسجد.</p>
 
-<p>ليه كابل قصير مهم؟ لأنك هتمشي كتير في الطواف والسعي ومنى وعرفات — كابل طويل متدلي من الجيب هيتلخبط في الناس. <a href="/anker/cables/anker-a8050-usb-c-cable" style="color:#2563eb;font-weight:600;">كابل انكر USB-C</a> 30cm بيدعم شحن سريع 60W ومش هيتعبك وإنت ماشي.</p>
+<p>ليه كابل قصير مهم؟ لأنك هتمشي كتير في الطواف والسعي ومنى وعرفات — كابل طويل متدلي من الجيب هيتلخبط في الناس. <a href="/anker/cables/anker-powerline-usb-c-usb-c" style="color:#2563eb;font-weight:600;">كابل انكر باورلاين 3</a> طوله 0.9 متر وقدرته لحد 60 واط، فلفّه في الجيب وإنت ماشي.</p>
 
 <h2>خامساً: خطة الشحن في أيام الحج — سيناريو واقعي</h2>
 
@@ -394,7 +394,7 @@ export const chargers_hajj_umrah_saudi_arabia_essentials: BlogArticle = {
 
 <p>One cable isn't enough. Bring <strong>at least two</strong>: a short USB-C cable (30cm) for the power bank in your pocket, and a long USB-C cable (1.8m) for hotel or mosque charging.</p>
 
-<p>Why is a short cable important? Because you'll walk extensively during Tawaf, Sa'i, and between Mina and Arafat — a long cable dangling from your pocket will get tangled with other pilgrims. An <a href="/en/anker/cables/anker-a8050-usb-c-cable" style="color:#2563eb;font-weight:600;">Anker USB-C cable</a> at 30cm supports 60W fast charging without getting in your way.</p>
+<p>Why is a short cable important? Because you'll walk extensively during Tawaf, Sa'i, and between Mina and Arafat — a long cable dangling from your pocket will get tangled with other pilgrims. The <a href="/en/anker/cables/anker-powerline-usb-c-usb-c" style="color:#2563eb;font-weight:600;">Anker PowerLine III</a> is 0.9m long and rated up to 60W, so coil it in your pocket while you walk.</p>
 
 <h2>Fifth: Charging Strategy for Hajj Days — Realistic Scenario</h2>
 

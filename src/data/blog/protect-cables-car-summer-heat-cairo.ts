@@ -4,7 +4,7 @@ export const protect_cables_car_summer_heat_cairo: BlogArticle = {
     slug: 'protect-cables-car-summer-heat-cairo',
     category: 'tips',
     publishDate: '2026-05-28',
-    modifiedDate: '2026-10-04',
+    modifiedDate: '2026-12-23',
     readingTime: 9,
     relatedProducts: [
         'anker-a8050-usb-c-cable',
@@ -41,7 +41,7 @@ export const protect_cables_car_summer_heat_cairo: BlogArticle = {
                 },
                 {
                     question: 'إيه أكتر حاجة بتخلّي الكابل يتلف في العربية بسرعة؟',
-                    answer: 'ثلاث حاجات: (1) التلوّي المستمر حول الفيتة أو في الباب، (2) الشمس المباشرة على الغلاف البلاستيك، (3) السحب من الكابل مش من الرأس. 92% من التلف بيحصل في أول 2cm عند الموصل — ده بيشير إن الضغط الميكانيكي بجانب الحرارة هو القاتل الحقيقي.'
+                    answer: 'ثلاث حاجات: (1) التلوّي المستمر حول الفيتة أو في الباب، (2) الشمس المباشرة على الغلاف البلاستيك، (3) السحب من الكابل مش من الرأس. أكتر مكان معرّض للتلف هو أول الكابل عند الموصل، لأن التني والشد بيتجمعوا هناك.'
                 },
                 {
                     question: 'هل في كابل بيتحمل حرارة 80 درجة مئوية؟',
@@ -105,7 +105,7 @@ export const protect_cables_car_summer_heat_cairo: BlogArticle = {
     <li style="margin-bottom:16px;">🔄 <strong>الحل #2 — خلّيه فاضي مش متلوّي:</strong> الكابل المتلوّي حول فيتة الكانسلة أو متعقّد فيه نفسه → ضغط ميكانيكي + حرارة = كسر داخلي مخفي. لفّه بشكل واسع.</li>
     <li style="margin-bottom:16px;">🛡️ <strong>الحل #3 — Velcro Cable Organizer:</strong> بـ 15-25 جنيه تلاقي منظمات كابل Velcro تحفظ الكابل ملفوف بشكل صح بدون ضغط. متاحة في Carrefour وعلى Jumia.</li>
     <li style="margin-bottom:16px;">⚡ <strong>الحل #4 — استخدم كابل قصير للعربية:</strong> كابل 30-50cm للعربية أحسن من كابل 2m — أقل تلوّي، أقل احتكاك، أقل مساحة مكشوفة للحرارة.</li>
-    <li style="margin-bottom:16px;">🔌 <strong>الحل #5 — اسحب من الرأس مش من الكابل:</strong> 92% من التلف بيبدأ في أول 2cm عند الموصل. سبب واحد: الناس بتسحب الكابل من منتصفه مش من الرأس البلاستيكي. عادة واحدة بتوفّر مئات الجنيهات.</li>
+    <li style="margin-bottom:16px;">🔌 <strong>الحل #5 — اسحب من الرأس مش من الكابل:</strong> التني والشد بيتجمعوا عند الموصل، فالسحب من نص الكابل بيضعف النقطة دي. امسك الرأس البلاستيك وانت بتفصله.</li>
 </ul>
 
 <h2>الكابلات المُوصى بها لعربيتك في مصر</h2>
@@ -240,7 +240,7 @@ export const protect_cables_car_summer_heat_cairo: BlogArticle = {
                 },
                 {
                     question: 'What damages car cables fastest in Egyptian summer heat?',
-                    answer: 'Three factors combined: (1) Continuous coiling that creates mechanical stress, (2) Direct sunlight on plastic insulation, (3) Pulling the cable body instead of the connector head. Studies show 92% of cable damage starts within 2cm of the connector — heat plus mechanical stress is the real killer.'
+                    answer: 'Three factors combined: (1) Continuous coiling that creates mechanical stress, (2) Direct sunlight on plastic insulation, (3) Pulling the cable body instead of the connector head. The section next to the connector is the most exposed, because bending and pulling concentrate there.'
                 },
                 {
                     question: 'Is there a cable that can handle 80°C car temperatures?',
@@ -304,7 +304,7 @@ export const protect_cables_car_summer_heat_cairo: BlogArticle = {
     <li style="margin-bottom:16px;">🔄 <strong>Tip #2 — Never leave it tightly coiled:</strong> A cable wound around the gear shift or tangled in itself creates mechanical stress + heat = hidden internal fractures. Coil it loosely.</li>
     <li style="margin-bottom:16px;">🛡️ <strong>Tip #3 — Use a Velcro Cable Organizer:</strong> For 15-25 EGP, Velcro organizers keep your cable properly coiled without compression stress. Available at Carrefour Egypt and on Jumia.</li>
     <li style="margin-bottom:16px;">⚡ <strong>Tip #4 — Use a short cable for the car:</strong> A 30-50cm cable for car charging beats a 2m cable — less coiling, less friction, less surface area exposed to heat.</li>
-    <li style="margin-bottom:16px;">🔌 <strong>Tip #5 — Always pull from the head, not the cable:</strong> 92% of cable damage starts within 2cm of the connector. One reason: people pull the cable body instead of the plastic connector head. One habit change saves hundreds of EGP.</li>
+    <li style="margin-bottom:16px;">🔌 <strong>Tip #5 — Always pull from the head, not the cable:</strong> Bending and pulling concentrate at the connector, so tugging the middle of the cable weakens that spot. Hold the plastic head when you unplug.</li>
 </ul>
 
 <h2>Why Egyptian Summers Destroy Cables Faster Than Anywhere Else</h2>

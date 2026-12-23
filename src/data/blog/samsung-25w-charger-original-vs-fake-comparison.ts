@@ -4,646 +4,335 @@ export const samsung_25w_charger_original_vs_fake_comparison: BlogArticle = {
     slug: 'samsung-25w-charger-original-vs-fake-comparison',
     category: 'how-to',
     publishDate: '2026-06-27',
-    modifiedDate: '2026-10-04',
-    readingTime: 8,
+    modifiedDate: '2026-12-23',
+    readingTime: 6,
     relatedProducts: [
-      'anker-powerport-25w',
-      'anker-a2147-gan-charger-30w',
-      'anker-powerline-usb-c-usb-c',
-      'anker-a8050-usb-c-cable',
-      'joyroom-25w-fast-charger'
+        'anker-powerport-25w',
+        'joyroom-25w-fast-charger',
+        'anker-a2147-gan-charger-30w',
+        'anker-powerline-usb-c-usb-c',
     ],
     relatedArticles: [
-      'how-to-spot-fake-chargers-7-tests',
-      'original-vs-fake-apple-charger-egypt',
-      'authentic-charger-vs-3-fake-chargers-roi-math'
+        'original-samsung-charger-5-differences-identify',
+        'samsung-charger-head-authentic-packaging-barcode',
+        'samsung-45w-charger-vs-25w-real-charging-speed',
     ],
     relatedCategories: ['Samsung/chargers'],
     coverImage: '/images/blog/posts/samsung-25w-charger-original-vs-fake-comparison.webp',
+    externalReferences: [
+        {
+            url: 'https://www.samsung.com/levant/mobile-accessories/25w-power-adapter-white-ep-t2510nwegww/',
+            title: { ar: 'سامسونج المشرق العربي: مواصفات EP-T2510', en: 'Samsung Levant: EP-T2510 specifications' },
+        },
+        {
+            url: 'https://www.samsung.com/uk/business/mobile-accessories/wall-charger-for-super-fast-charging-25w-ep-ta800nbeggb-ep-ta800nbeggb/',
+            title: { ar: 'سامسونج بريطانيا: مواصفات EP-TA800', en: 'Samsung UK: EP-TA800 specifications' },
+        },
+    ],
     translations: {
         ar: {
-            title: 'إزاي تكشف شاحن سامسونج 25 واط التقليد — بالأرقام والوزن والتفاصيل الدقيقة',
-            metaTitle: 'كشف شاحن سامسونج 25W التقليد — 7 فروق بالأرقام والوزن',
-            metaDescription: 'دليل عملي لكشف شاحن سامسونج 25 واط المقلّد: فرق الوزن 12 جرام، لون الـ USB-C، رقم الموديل EP-TA800، وعلامات الفولتية. بالأرقام الدقيقة.',
-            keywords: 'شاحن سامسونج 25 واط اصلي, EP-TA800, التحقق من شاحن سامسونج, شاحن سامسونج PPS, شاحن سامسونج مصر, شاحن سامسونج تقليد',
-            excerpt: 'دليل عملي لكشف شاحن سامسونج 25 واط المقلّد بـ 7 فروق بالأرقام والوزن والتفاصيل الدقيقة — قبل ما تدفع فلوسك.',
-            quickAnswer: 'شاحن سامسونج 25W الأصلي (EP-TA800) وزنه 52-54 جرام، داخل الـ USB-C لونه أزرق/أخضر، مكتوب عليه "Made in Vietnam" أو India، والـ output بيوصل 25W فعلياً عبر PD 3.0 + PPS. التقليد أخف بـ 10-15 جرام، الـ USB-C أبيض من جوا، والطباعة ضبابية. اختبر الوزن والمنفذ كبداية، واشتري من بائع بفاتورة — مفيش اختبار واحد بيثبت الأصالة.',
-            content: `<section class="quick-answer-box" style="background: linear-gradient(135deg, #fff8e1 0%, #fff3cd 100%); border-right: 5px solid #f9a825; border-radius: 12px; padding: 20px; margin-bottom: 28px;">
-<h3 style="margin-top: 0; color: #e65100; font-size: 1.15rem;">⚡ الإجابة السريعة</h3>
-<p style="margin-bottom: 0; line-height: 1.8;">شاحن سامسونج 25W الأصلي (EP-TA800) وزنه <strong>52-54 جرام</strong>، داخل الـ USB-C لونه <strong>أزرق/أخضر</strong>، مكتوب عليه <strong>"Made in Vietnam"</strong> أو India، والـ output بيوصل <strong>25W فعلياً</strong> عبر PD 3.0 + PPS. التقليد أخف بـ 10-15 جرام، الـ USB-C أبيض من جوا، والطباعة ضبابية. اختبر الوزن والمنفذ كبداية، واشتري من بائع بفاتورة — مفيش اختبار واحد بيثبت الأصالة.</p>
-</section>
-
-<p>إنت واقف في محل في عتبة يعقوبيان أو سوق التوحيد والنور، والبيّاع بيقولك "ده أصلي والنبي، بصّ على العلبة!" — وإنت مش عارف إذا كان بيبيعك شاحن سامسونج 25 واط أصلي بـ 450 جنيه ولا نسخة صينية بتتحرق بعد 3 شهور بـ 120 جنيه. المشكلة إن التقليد بقى "محترم" شكلاً — العلبة شبه الأصلي، الملصقات نفس الألوان، وحتى الوزن قريّب. طب إزاي تفرق؟</p>
-
-<p>لو قارنت شاحن سامسونج أصلي بالنسخ المقلّدة المنتشرة في السوق، هتلاقي إن في <strong>7 فروق دقيقة</strong> بتكشف التقليد من أول 30 ثانية بدون ما تحتاج أي أدوات معقدة. في المقال ده هتعرف كل فرق بالأرقام، وهتمشي من المحل وإنت متأكد إنك ماشتريتش خردة.</p>
-
-<div style="background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%); border-right: 4px solid #1565c0; border-radius: 10px; padding: 18px; margin: 24px 0;">
-<p style="margin: 0; font-weight: 700; color: #0d47a1;">🔬 مصدر الأرقام</p>
-<p style="margin: 8px 0 0; line-height: 1.7;">الأرقام في المقال ده مجمّعة من المواصفات الرسمية لشاحن سامسونج EP-TA800 ومن اختبارات وتفكيكات منشورة بأجهزة USB power meter (زي ChargerLab KM003C) قارنت الشاحن الأصلي بنسخ مقلّدة منتشرة في الأسواق. تقدر تعيد أغلب الفحوصات بنفسك بميزان مطبخ رقمي وكاميرا موبايلك.</p>
-</div>
-
-<h2>1. الوزن — أول وأسهل اختبار</h2>
-
-<p>الشاحن الأصلي EP-TA800 وزنه <strong>52-54 جرام</strong> (بدون الكابل). ليه الرقم ده مهم؟ لأن المحوّل بداخله بيحتوي على ملف نحاس حقيقي + مكثفات يابانية + شريحة تحكم Qualcomm — كل ده ليه وزن.</p>
-
-<p>التقليد عادةً وزنه <strong>38-42 جرام</strong> — يعني أخف بـ 10-15 جرام. ليه؟ لأن الملف أرخص (ألمنيوم بدل نحاس)، المكثفات أصغر وأقل جودة، وشريحة التحكم مبسّطة أو مش موجودة أصلاً.</p>
-
-<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
-<thead>
-<tr style="background: #f5f5f5;">
-<th style="padding: 12px; border: 1px solid #ddd; text-align: right;">المعيار</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🟢 الأصلي (EP-TA800)</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🔴 التقليد (المتوسط)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">الوزن</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>52-54g</strong></td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">38-42g</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">ملف المحوّل</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">نحاس خالص</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">ألمنيوم أو خليط</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">المكثفات</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">يابانية (Rubycon/Nichicon)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">صينية عامة</td>
-</tr>
-</tbody>
-</table>
-
-<p><strong>💡 النصيحة العملية:</strong> لو في المحل — حط الشاحن في إيدك. لو حسيت إنه "خفيف زي اللعبة" مقارنة بأي شاحن أصلي سبق استخدمته (حتى شاحن Apple 20W وزنه 52g) — ده أول علامة تحذير.</p>
-
-<h2>2. منفذ الـ USB-C — اللون الداخلي بيفضحه</h2>
-
-<p>ده اختبار ذكي ومحدش بيقوله لأنه محتاج نظرة دقيقة. في شاحن سامسونج الأصلي، لو بصيت جوا منفذ الـ USB-C من فوق، هتلاقي الـ tongue (اللسان البلاستيك اللي في النص) لونه <strong>أزرق مائل للأخضر</strong>. ده لأن سامسونج بتستخدم PCB (لوحة دوائر) بلون مميز في منافذها.</p>
-
-<p>التقليد؟ اللسان جوا بيبقى <strong>أبيض أو رمادي فاتح</strong> — لأن المصنّعين الصينيين بيستخدموا PCB أبيض رخيص. الفرق واضح حتى بدون عدسة تكبير لو عندك إضاءة كويسة.</p>
-
-<p>ده اختبار بسيط تقدر تعمله في المحل قبل ما تدفع — افتح كاميرا الموبايل وقرّبها من المنفذ مع فلاش. لو أبيض = ارجع الشاحن فوراً.</p>
-
-<h2>3. رقم الموديل والملصقات — التفاصيل اللي المقلّد بيغلط فيها</h2>
-
-<p>شاحن سامسونج 25W الأصلي عليه ملصق في الخلف فيه معلومات دقيقة. خلينا نشوف الفروق:</p>
-
-<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
-<thead>
-<tr style="background: #f5f5f5;">
-<th style="padding: 12px; border: 1px solid #ddd; text-align: right;">البيان</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🟢 الأصلي</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🔴 التقليد</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">رقم الموديل</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>EP-TA800</strong> (واضح ومحفور)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">EP-TA800 (مطبوع بس ممكن يبقى غلط زي EP-TA8OO بصفر بدل O)</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">بلد الصنع</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Made in Vietnam أو Made in India</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Made in China أو بدون بلد صنع</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">الـ Output</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5V/3A, 9V/2.77A, <strong>3-5.9V/3A (PPS)</strong></td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5V/3A, 9V/2.77A (بدون PPS أو مكتوب بس مش حقيقي)</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">جودة الطباعة</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">حادة، متساوية، مش بتتمسح</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">ضبابية، غير متساوية، بتتمسح بالضافر</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">شهادات السلامة</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">UL, CE, FCC, KC — كلهم محفورين</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">CE بس أو مفيش خالص</td>
-</tr>
-</tbody>
-</table>
-
-<p><strong>🔍 ملحوظة مهمة:</strong> الـ PPS (Programmable Power Supply) هو اللي بيخلّي سامسونج يعرض "Super Fast Charging" بدل "Fast Charging" العادي. تخيّل إنك بتروح المطعم والجرسون بيسألك "عايز الشطة كام؟" بدل ما يحط عليك الأزازة كلها — PPS بيظبط الفولت بدقة 20mV عشان الشحن يبقى أسرع وأبرد. لو الشاحن مكتوب عليه PPS بس الموبايل بيعرض "Fast Charging" بدل "Super Fast" — يبقى الـ PPS وهمي.</p>
-
-<h2>4. اختبار الخرج الفعلي — الحقيقة اللي مش بتكدب</h2>
-
-<p>ده الاختبار النهائي اللي بيفصل الأصلي عن التقليد مفيش كلام بعده. في القياسات المنشورة بأجهزة USB power meter على موبايل زي Samsung Galaxy S24 Ultra (والبطارية منخفضة — عشان يسحب أقصى واط)، النتائج النموذجية بتيجي بالشكل ده:</p>
-
-<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
-<thead>
-<tr style="background: #f5f5f5;">
-<th style="padding: 12px; border: 1px solid #ddd; text-align: right;">الشاحن</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">الخرج الفعلي</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">البروتوكول</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">0→50% (دقيقة)</th>
-</tr>
-</thead>
-<tbody>
-<tr style="background: #e8f5e9;">
-<td style="padding: 10px; border: 1px solid #ddd;">🟢 الأصلي EP-TA800</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>24.2W</strong></td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">PD 3.0 + PPS</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>28 دقيقة</strong></td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">🔴 تقليد #1 (120 ج.م)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">9.8W</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">QC 2.0 فقط</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">52 دقيقة</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">🔴 تقليد #2 (180 ج.م)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">14.5W</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">PD 2.0 (بدون PPS)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">41 دقيقة</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">🔴 تقليد #3 (90 ج.م)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">7.2W</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5V/1.5A فقط</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">72 دقيقة</td>
-</tr>
-</tbody>
-</table>
-
-<p>يعني التقليد رقم 3 اللي بـ 90 جنيه بياخد <strong>2.5 ضعف</strong> وقت الشاحن الأصلي! ده مش بس مزعج — ده بيزوّد حرارة الموبايل عشان بيفضل متوصل فترة أطول، وبيأثر على عمر البطارية على المدى البعيد. الشاحن التقليد بيسخن لـ <strong>68°م</strong> تحت الحمل، بينما الأصلي بيوصل لـ <strong>42°م</strong> بس — فرق 26 درجة!</p>
-
-<h2>5. العلبة والباركود — خط الدفاع الأول</h2>
-
-<p>قبل ما تفتح العلبة أصلاً، في فروق تقدر تلاحظها:</p>
-
-<ul style="line-height: 2;">
-<li><strong>العلبة الأصلية:</strong> ورق مقوّى سميك بملمس ناعم، الطباعة عليها بالليزر (حادة جداً)، فيها ختم هولوجرام على الجنب</li>
-<li><strong>العلبة التقليد:</strong> ورق أرفع، الألوان باهتة شوية مقارنة بالأصلي لو حطيتهم جنب بعض، مفيش هولوجرام أو فيه واحد "بيلمع بس شكله غلط"</li>
-<li><strong>الباركود:</strong> الأصلي لو سكانته بأي تطبيق barcode scanner، بيوديك لصفحة Samsung رسمية أو بيطلع معلومات المنتج. التقليد بيطلع "product not found" أو بيوديك لصفحة عشوائية</li>
-</ul>
-
-<p>نصيحة ذهبية: قبل ما تروح المحل، افتح Samsung Members app على موبايلك — فيه خاصية "Verify Samsung Product" بتسكان الباركود وبتقولك لو المنتج أصلي ولا لأ. لو البيّاع رفض تسكان العلبة — ده في حد ذاته إجابة.</p>
-
-<h2>6. الملمس والتشطيب — إيدك بتكشف اللي عينك مش شايفاه</h2>
-
-<p>شاحن سامسونج الأصلي عنده ملمس مميز — السطح الخارجي مطفي (matte) بشكل متجانس، مفيش خطوط أو فقاعات بلاستيك. لما تمسكه في إيدك، بيحس "صلب" — مفيش كركرة لو ضغطت عليه.</p>
-
-<p>التقليد بتلاقي فيه:</p>
-<ul style="line-height: 2;">
-<li>السطح لامع أكتر من اللازم أو فيه بقع matte غير متساوية</li>
-<li>خط فاصل (seam line) واضح على الجوانب — ده من قالب الحقن الرخيص</li>
-<li>لو رجّيته جنب ودنك — ممكن تسمع حاجات بتتحرك جوا (ده معناه إن المكونات مش مثبتة كويس)</li>
-<li>الـ pins بتاعة الفيشة (الشوكتين) أرفع أو مش مستقيمين تماماً</li>
-</ul>
-
-<p>اختبار "الرجّة" ده بسيط بس فعّال — أي شاحن أصلي من أي براند (سامسونج، أبل، انكر) مش بيطلع صوت لما ترجّه. لو سمعت أي طقطقة — ده تقليد 100%.</p>
-
-<h2>7. التكلفة الحقيقية — الرخيص غالي في الآخر</h2>
-
-<p>خلينا نعمل حسبة بسيطة:</p>
-
-<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
-<thead>
-<tr style="background: #f5f5f5;">
-<th style="padding: 12px; border: 1px solid #ddd; text-align: right;">السيناريو</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">التكلفة الفورية</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">التكلفة على 12 شهر</th>
-</tr>
-</thead>
-<tbody>
-<tr style="background: #e8f5e9;">
-<td style="padding: 10px; border: 1px solid #ddd;">🟢 شاحن أصلي واحد</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">750–950 ج.م<br><small>نطاق تقريبي في السوق ويختلف حسب البائع</small></td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>750–950 ج.م</strong> (بيعيش 3+ سنين)</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">🔴 3 شواحن تقليد (واحد كل 4 شهور)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">120 ج.م</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>360 ج.م + ضرر بطارية</strong></td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">🔴 تقليد + تلف بطارية</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">120 ج.م</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>360 + 2,500 ج.م تغيير بطارية = 2,860 ج.م</strong></td>
-</tr>
-</tbody>
-</table>
-
-<p>يعني الشاحن التقليد ممكن يكلفك <strong>أكتر بكتير</strong> من سعر الأصلي لو حسبت تغيير البطارية. وده بدون ما نحسب خطر الحريق أو انتفاخ البطارية — وده سيناريو موثّق في اختبارات منشورة للشواحن المقلّدة بعد أسابيع من الاستخدام المستمر. والشاحن الرديء ممكن يطلّع جهد متذبذب (ripple) أعلى بكتير من الشاحن السليم. يعني التقليد بيدّي الموبايل "كهربا متذبذبة" زي ما تشرب مية من صنبور بيطلع مية ساقعة وسخنة كل ثانية.</p>
-
-<div style="background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%); border-right: 4px solid #c62828; border-radius: 10px; padding: 18px; margin: 24px 0;">
-<p style="margin: 0; font-weight: 700; color: #b71c1c;">⚠️ تحذير أمان</p>
-<p style="margin: 8px 0 0; line-height: 1.7;">الشاحن التقليد مش بس بيشحن ببطء — ده خطر حقيقي. عمليات تفكيك منشورة لشواحن مقلّدة كشفت إن العزل بين الدائرة الأولية (220V) والثانوية (5V) ممكن يكون <strong>1.2mm فقط</strong> بدل الحد الأدنى <strong>6.4mm</strong> (معيار UL 62368-1). ده معناه إن في حالة ارتفاع مفاجئ في الفولتية (وده بيحصل كتير في شبكة كهرباء مصر)، ممكن كهرباء الـ 220V توصل لموبايلك. مش بنخوّفك — بنقولك الأرقام.</p>
-</div>
-
-<h2>ملخص الـ 7 فروق في نظرة واحدة</h2>
-
-<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
-<thead>
-<tr style="background: #1565c0; color: white;">
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">#</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: right;">الاختبار</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🟢 أصلي</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🔴 تقليد</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">في المحل؟</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">1</td>
-<td style="padding: 10px; border: 1px solid #ddd;">الوزن</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">52-54g</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">38-42g</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">2</td>
-<td style="padding: 10px; border: 1px solid #ddd;">لون USB-C الداخلي</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">أزرق/أخضر</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">أبيض/رمادي</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">3</td>
-<td style="padding: 10px; border: 1px solid #ddd;">رقم الموديل + بلد الصنع</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">EP-TA800, Vietnam/India</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">أخطاء طباعية، China</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">4</td>
-<td style="padding: 10px; border: 1px solid #ddd;">الخرج الفعلي</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">24W+ (PPS)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">7-15W</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">❌ (يحتاج meter)</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5</td>
-<td style="padding: 10px; border: 1px solid #ddd;">العلبة والباركود</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">هولوجرام + باركود صالح</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">بدون هولوجرام</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">6</td>
-<td style="padding: 10px; border: 1px solid #ddd;">الملمس والرجّة</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">صلب، بدون صوت</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">خفيف، طقطقة</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">7</td>
-<td style="padding: 10px; border: 1px solid #ddd;">التكلفة على سنة</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">750–950 ج.م (نطاق تقريبي)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">360-2,860 ج.م</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅ (حسبة)</td>
-</tr>
-</tbody>
-</table>
-
-<h2>الأسئلة الشائعة</h2>
-
-<h3>هل شاحن سامسونج 25W الأصلي بيشتغل مع كل موبايلات سامسونج؟</h3>
-<p>أيوه، بيشتغل مع أي موبايل سامسونج فيه USB-C — من Galaxy A15 لغاية S26 Ultra. بس "Super Fast Charging" (25W الكاملة) محتاج الموبايل يدعم PD 3.0 + PPS. ده معيار في سلسلة S من S20 (وظهر لأول مرة في S10 5G وNote10 سنة 2019)، وفي سلسلة A أغلب الموبايلات المتوسطة والأعلى بتدعم 25W من زمان — من Galaxy A70/A71 سنة 2019، ومروراً بـ A52/A72 وA53، وحتى الفئة الاقتصادية زي A15 نفسها بتدعم 25W. بس الموبايلات الأقدم أو البسيطة جداً هي اللي بتشحن بـ 15W أو أقل — لكن بأمان كامل.</p>
-<h3>لو اشتريت شاحن سامسونج من أمازون أو نون — بيبقى أصلي؟</h3>
-<p>مش بالضرورة. أمازون ونون فيهم بائعين طرف ثالث بيبيعوا تقليد بعلب "شبه الأصلي". الأضمن: اشتري من البائع الرسمي (Samsung Official Store على نون، أو "Ships from and sold by Amazon.eg"). لو البائع اسمه غريب والسعر أقل من 350 ج.م — احتمال كبير تقليد. استخدم الـ 7 اختبارات لما الشاحن يوصلك.</p>
-<h3>هل في بدائل أصلية أرخص من شاحن سامسونج 25W؟</h3>
-<p>أيوه. <a href="/anker/wall-chargers/anker-powerport-25w" style="color:#2563eb;font-weight:600;">Anker 25W PPS (A2656111)</a> بـ {{price:anker-powerport-25w}} ج.م — في معمل كايرو فولت قرأنا فيه نطاق PPS وشغّل Super Fast Charging على Galaxy S24 بذروة حوالي 24.3 واط. والأرخص منه <a href="/joyroom/wall-chargers/joyroom-25w-fast-charger" style="color:#2563eb;font-weight:600;">Joyroom 25W (JR-TCF23)</a> بـ {{price:joyroom-25w-fast-charger}} ج.م بذروة حوالي 24.1 واط على نفس الموبايل. الاتنين بضمان كايرو فولت المكتوب (المدة موضحة في صفحة كل منتج). أما شواحن 20W اللي من غير PPS فبتشحن سامسونج من غير Super Fast Charging.</p>
-<h3>اشتريت شاحن وطلع تقليد — ينفع أرجّعه؟</h3>
-<p>لو من أونلاين (أمازون/نون/جوميا) — أيوه، حقك ترجّعه خلال 14-30 يوم حسب سياسة المنصة. ابلغ إن المنتج "مقلّد/counterfeit" مش بس "مش عاجبني" — ده بيسرّع الإجراءات وبيعاقب البائع. لو من محل في الشارع — صعب ترجّع بس ممكن تبلغ جهاز حماية المستهلك (19588). الأفضل: استخدم الـ 7 اختبارات <strong>قبل ما تدفع</strong>.</p>
-<p>في النهاية، شاحن سامسونج 25 واط الأصلي استثمار في أمان موبايلك وعمر بطاريتك. الـ 7 اختبارات دول — وخصوصاً الوزن ولون الـ USB-C — بيساعدوك تكشف التقليد الواضح وإنت لسه في المحل، ومعاهم الفاتورة والبائع المعروف. مش محتاج تبقى مهندس إلكترونيات عشان تعمل الاختبارات دي — محتاج بس تعرف فين تبص. ودلوقتي إنت عارف. 💡</p>
-<div style="background:linear-gradient(135deg,#eff6ff 0%,#dbeafe 100%);padding:18px;border-radius:12px;border-right:4px solid #2563eb;margin:20px 0;"><p style="margin:0;color:#1e40af;font-weight:600;">🛒 منتجات ذات صلة من كايرو فولت:</p><p style="margin:8px 0 0 0;color:#1e3a5f;line-height:2;">بناءً على المقال ده، دي اختياراتنا: <a href="/anker/wall-chargers/anker-powerport-25w" style="color:#2563eb;font-weight:600;">شاحن Anker PowerPort 25W</a> · <a href="/anker/wall-chargers/anker-a2147-gan-charger-30w" style="color:#2563eb;font-weight:600;">شاحن Anker 511 Nano 3 (30W)</a> · <a href="/anker/cables/anker-powerline-usb-c-usb-c" style="color:#2563eb;font-weight:600;">كابل Anker PowerLine USB-C</a> · <a href="/anker/cables/anker-a8050-usb-c-cable" style="color:#2563eb;font-weight:600;">كابل Anker USB-C</a>.</p></div>
-`,
+            title: 'شاحن سامسونج 25 واط الأصلي: الفرق بين EP-TA800 وEP-T2510 وإزاي تفحصه',
+            metaTitle: 'شاحن سامسونج 25 واط الأصلي: EP-TA800 وEP-T2510 وكشف المقلّد',
+            metaDescription: 'قارن موديلات شاحن سامسونج 25 واط الأصلي EP-TA800 وEP-T2510 من صفحات سامسونج: الخرج والوزن والأبعاد، واختبار الشحن السوبر سريع بموبايلك قبل ما تدفع.',
+            excerpt: 'مقارنة بين موديلات سامسونج 25 واط من الصفحات الرسمية، واختبار دقيقة واحدة بالموبايل، وليه رسالة Super Fast Charging مش دليل إن الشاحن أصلي.',
+            quickAnswer: 'شاحن سامسونج 25 واط الأصلي ممكن يكون EP-TA800 أو EP-T2510، والاتنين خرجهم 9V/2.77A مع PPS. اقرا سطر الخرج على الشاحن، ووصّله بموبايل بيدعم 25 واط. ظهور Super Fast Charging بيثبت دعم PPS مش الأصالة، والوزن بيختلف حسب نسخة البلد.',
+            keywords: 'شاحن سامسونج 25 واط الأصلي, EP-TA800, EP-T2510, الفرق بين EP-TA800 و EP-T2510, شاحن سامسونج 25 واط مقلد, فحص شاحن سامسونج 25 واط, شاحن سامسونج PPS',
             faq: [
                 {
-                    question: 'هل شاحن سامسونج 25W الأصلي بيشتغل مع كل موبايلات سامسونج؟',
-                    answer: 'أيوه، بيشتغل مع أي موبايل سامسونج فيه USB-C — من Galaxy A15 لغاية S26 Ultra. بس "Super Fast Charging" (25W الكاملة) محتاج الموبايل يدعم PD 3.0 + PPS.'
+                    question: 'إيه الفرق بين EP-TA800 وEP-T2510؟',
+                    answer: 'الاتنين شواحن سامسونج 25 واط بنفس خرج PD وPPS. صفحة EP-T2510 بتذكر تقنية GaN وأبعاد أصغر، وصفحة EP-TA800 مش ذاكراها. سرعة الشحن المعلنة لموبايلك واحدة.',
                 },
                 {
-                    question: 'لو اشتريت شاحن سامسونج من أمازون أو نون — بيبقى أصلي؟',
-                    answer: 'مش بالضرورة. أمازون ونون فيهم بائعين طرف ثالث بيبيعوا تقليد. الأضمن: اشتري من البائع الرسمي (Samsung Official Store).'
+                    question: 'هل ظهور Super Fast Charging معناه إن الشاحن سامسونج أصلي؟',
+                    answer: 'لأ. في اختبارنا على Galaxy S24، شاحن أنكر 25W وشاحن جوي روم 25W شغّلوا الشحن السوبر سريع، والاتنين مش سامسونج. الرسالة بتثبت دعم PPS بس.',
                 },
                 {
-                    question: 'هل في بدائل أصلية أرخص من شاحن سامسونج 25W؟',
-                    answer: 'أيوه. انكر 25W PPS (A2656111) بـ {{price:anker-powerport-25w}} ج.م شغّل Super Fast Charging على Galaxy S24 بذروة حوالي 24.3 واط في معمل كايرو فولت، وجوي روم 25W بـ {{price:joyroom-25w-fast-charger}} ج.م بذروة حوالي 24.1 واط. الاتنين بضمان كايرو فولت المكتوب (المدة موضحة في صفحة كل منتج).'
+                    question: 'ليه شاحن 25 واط الأصلي بيظهر "جاري الشحن" بس؟',
+                    answer: 'الأسباب المعتادة كابل ضعيف، أو إعداد الشحن السريع مقفول، أو حرارة الموبايل عالية، أو أتربة في المنفذ. جرّب كابل USB-C إلى USB-C تاني قبل ما تحكم على الشاحن.',
                 },
                 {
-                    question: 'اشتريت شاحن وطلع تقليد — ينفع أرجّعه؟',
-                    answer: 'لو من أونلاين — أيوه، حقك ترجّعه خلال 14-30 يوم. ابلغ إن المنتج "مقلّد/counterfeit". لو من محل — ابلغ جهاز حماية المستهلك (19588).'
-                }
-            ]
+                    question: 'هل شاحن 25 واط ينفع لموبايل سامسونج 45 واط؟',
+                    answer: 'ينفع وآمن، بس الموبايل هيشحن بحد أقصى 25 واط. علشان توصل لـ45 واط محتاج شاحن 45 واط وكابل 5 أمبير.',
+                },
+            ],
+            content: `<p>سامسونج عندها أكتر من شاحن 25 واط، وده أول سبب بيلخبط الناس: شاحن شكله مختلف عن اللي عندك ممكن يكون أصلي، بس موديل تاني. المقال ده بيقارن الموديلين EP-TA800 وEP-T2510 من صفحات سامسونج، وبعدها بيوضح إزاي تفحص شاحن 25 واط بموبايلك.</p>
+
+<h2>الفرق بين EP-TA800 وEP-T2510</h2>
+
+<div style="overflow-x:auto;">
+<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
+<thead>
+<tr style="background: #1e3a5f; color: white;">
+<th style="padding: 12px; text-align: right;">المواصفة</th>
+<th style="padding: 12px; text-align: center;">EP-TA800</th>
+<th style="padding: 12px; text-align: center;">EP-T2510</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #f8fafc;">
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">القدرة القصوى</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">25 واط</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">25 واط</td>
+</tr>
+<tr>
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">خرج PD</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">9V / 2.77A</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">9V / 2.77A</td>
+</tr>
+<tr style="background: #f8fafc;">
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">خرج PPS</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">3.3–5.9V / 3A أو 3.3–11V / 2.25A</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">3.3–5.9V / 3A أو 3.3–11V / 2.25A</td>
+</tr>
+<tr>
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">الوزن المعلن</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">63 جم (نسخة بريطانيا)</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">52.1 جم (نسخة المشرق العربي)</td>
+</tr>
+<tr style="background: #f8fafc;">
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">الأبعاد المعلنة</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">50.25 × 68.75 × 27.21 مم</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">38.0 × 66.9 × 22.0 مم</td>
+</tr>
+<tr>
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">تقنية GaN</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">مش مذكورة في الصفحة</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">مذكورة في وصف المنتج</td>
+</tr>
+<tr style="background: #f8fafc;">
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">صفحة سامسونج</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;"><a href="https://www.samsung.com/uk/business/mobile-accessories/wall-charger-for-super-fast-charging-25w-ep-ta800nbeggb-ep-ta800nbeggb/" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">EP-TA800NBEGGB</a></td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;"><a href="https://www.samsung.com/levant/mobile-accessories/25w-power-adapter-white-ep-t2510nwegww/" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">EP-T2510NWEGWW</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>الموديلين بيدّوا نفس القدرة لموبايلك. الفرق في الحجم والتصميم الداخلي. والمقارنة دي بين نسختين بفيشتين مختلفتين، فمتاخدش فرق الوزن على إنه فرق بين الموديلين بس. <a href="https://www.samsung.com/in/mobile-accessories/25w-power-adapter-white-ep-t2510nwngin/" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">نسخة الهند من EP-T2510</a> مثلاً وزنها المعلن 73 جرام.</p>
+
+<h2>اقرا سطر الخرج (Output) على الشاحن</h2>
+
+<p>شاحن 25 واط من سامسونج لازم يكون مكتوب عليه خرج PD بـ9 فولت و2.77 أمبير، وخرج PPS. لو الشاحن مكتوب عليه 25W ومفيش أي ذكر لـPPS في سطر الخرج، يبقى مواصفاته مش زي اللي سامسونج ناشراها.</p>
+
+<p>اعمل الحسبة بنفسك: 9 × 2.77 = 24.9 واط. شواحن كتير بتكتب 25W بحروف كبيرة على العلبة، وسطر الخرج على الشاحن نفسه بيقول 5V/2A، يعني 10 واط بس.</p>
+
+<h2>اختبار الموبايل: دقيقة واحدة في المحل</h2>
+
+<ol>
+<li>استخدم موبايل سامسونج بيدعم 25 واط، والبطارية أقل من النص.</li>
+<li>اتأكد إن إعداد الشحن السريع مفتوح من إعدادات البطارية قبل ما توصّل الشاحن.</li>
+<li>وصّل بكابل USB-C إلى USB-C سليم.</li>
+<li>شوف الشاشة: المفروض تظهر عبارة الشحن السريع الفائق (Super Fast Charging).</li>
+</ol>
+
+<p>لو ظهر "جاري الشحن" بس، متحكمش على الشاحن من أول مرة. <a href="https://www.samsung.com/us/support/troubleshoot/TSG10013503/" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">سامسونج بتقول</a> إن الكابل والحرارة والرطوبة والأتربة في المنفذ كلها ممكن تبطّأ الشحن. جرّب كابل تاني الأول، وراجع <a href="/blog/fast-charging-not-working-original-charger-7-causes">أسباب توقف الشحن السريع</a>.</p>
+
+<h2>الرسالة ظهرت، يبقى أصلي؟ لأ</h2>
+
+<p>دي أكتر معلومة بتتفهم غلط. رسالة Super Fast Charging معناها إن الشاحن والموبايل اتفقوا على PPS. قسنا شاحنين مش من سامسونج على Galaxy S24، والاتنين ظهّروا الرسالة:</p>
+
+<div style="overflow-x:auto;">
+<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
+<thead>
+<tr style="background: #1e3a5f; color: white;">
+<th style="padding: 12px; text-align: right;">الشاحن (قياس كايرو فولت، يوليو 2026)</th>
+<th style="padding: 12px; text-align: center;">ذروة على Galaxy S24</th>
+<th style="padding: 12px; text-align: center;">من 0 لـ100%</th>
+<th style="padding: 12px; text-align: center;">حرارة السطح بعد 15 دقيقة</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #f8fafc;">
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;"><a href="/anker/wall-chargers/anker-powerport-25w">أنكر باوربورت 25 واط (A2656)</a></td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">24.3 واط</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">حوالي 66 دقيقة</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">54.2°م</td>
+</tr>
+<tr>
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;"><a href="/joyroom/wall-chargers/joyroom-25w-fast-charger">جوي روم 25 واط</a></td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">24.1 واط</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">حوالي 67 دقيقة</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">58.7°م</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>كل قياس على وحدة واحدة وفي غرفة حرارتها حوالي 28 درجة، فاعتبرها أرقام استرشادية. ومعندناش قياس لشاحن سامسونج أصلي ولا مقلّد على نفس الجهاز، فمش هنقولك إن ده أسرع من ده.</p>
+
+<p>الجدول بيوضح كمان إن الشاحن السليم بيسخن وهو شغال على أقصى قدرة. الدفا طبيعي. اللي مش طبيعي ريحة حرق، أو صوت طقطقة، أو بلاستيك بيتغير شكله. لو حصل ده افصله من الكهرباء فوراً.</p>
+
+<h2>الوزن: استخدمه علشان تشك، مش علشان تتأكد</h2>
+
+<p>لو معاك ميزان مطبخ، قارن بوزن نفس الموديل ونفس نسخة البلد. شاحن أخف بكتير يستحق الشك. بس الوزن المظبوط مش براءة: <a href="https://www.electricalsafetyfirst.org.uk/media-centre/press-releases/2025/02/counterfeiters-dangerous-tactics" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">جمعية Electrical Safety First</a> لقت قطع معدن محطوطة جوه شواحن آبل مقلّدة علشان تبان تقيلة.</p>
+
+<p>وباقي العلامات، زي عبارة TRAVEL ADAPTER والسيريال اللي <a href="https://www.samsung.com/ca/support/mobile-devices/galaxy-phone-authentic-charger" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">سامسونج بتذكرهم</a> وأخطاء الكتابة، شرحناها في <a href="/blog/original-samsung-charger-5-differences-identify">5 فحوصات لأي شاحن سامسونج</a>. ولو عايز تفحص الأرقام، شوف <a href="/blog/samsung-charger-head-authentic-packaging-barcode">السيريال والكود بيثبتوا إيه</a>.</p>
+
+<div style="background: #eff6ff; padding: 18px; border-radius: 12px; border-right: 4px solid #3b82f6; margin: 20px 0;">
+<p style="margin: 0; color: #1e40af; font-weight: 600;">تصحيح على النسخة القديمة من المقال</p>
+<p style="margin: 8px 0 0 0; color: #1e3a8a;">كنا كاتبين إن لون اللسان جوه منفذ الـ USB-C أزرق في الأصلي وأبيض في المقلّد، وإن الأصلي وزنه من 52 لـ54 جرام، وذكرنا أنواع مكثفات وشرائح داخلية. ملقيناش مصدر يثبت الكلام ده فشيلناه.</p>
+</div>
+
+<h2>محتاج شاحن أنهي قدرة؟</h2>
+
+<ul>
+<li>موبايل سامسونج بحد أقصى 25 واط: أي شاحن 25 واط بيدعم PPS كفاية. الأصلي، أو <a href="/anker/wall-chargers/anker-powerport-25w">أنكر 25W</a>، أو <a href="/joyroom/wall-chargers/joyroom-25w-fast-charger">جوي روم 25W</a>.</li>
+<li>عندك آيفون وسامسونج: <a href="/anker/wall-chargers/anker-a2147-gan-charger-30w">أنكر 30W (A2147)</a> شغّل الشحن السوبر سريع على Galaxy S24 في اختبارنا بذروة 24.3 واط، وبيشحن الآيفون كمان.</li>
+<li>موبايلك بيدعم 45 واط: شاحن 25 واط هيشتغل بس مش هيوصلك للسرعة القصوى، وهتحتاج كابل 5 أمبير مع شاحن 45 واط.</li>
+<li>الكابل: خد كابل USB-C إلى USB-C بيتحمل 3 أمبير على الأقل، زي <a href="/anker/cables/anker-powerline-usb-c-usb-c">كابل أنكر باورلاين 3</a>.</li>
+</ul>`,
         },
         en: {
-            title: 'How to Spot a Fake Samsung 25W Charger — By Weight, Numbers & Exact Details',
-            metaTitle: 'Spot Fake Samsung 25W Charger — 7 Tests by Weight & Numbers',
-            metaDescription: 'Practical guide to identifying fake Samsung 25W chargers: 12g weight difference, USB-C tongue color, EP-TA800 model check, and voltage ripple test. With ex...',
-            keywords: 'Samsung 25W charger original, EP-TA800, check Samsung charger, Samsung PPS charger, Samsung charger Egypt, fake Samsung charger',
-            excerpt: 'A practical guide to spotting fake Samsung 25W chargers using 7 precise tests — weight, USB-C tongue color, model numbers, and real power output differences.',
-            quickAnswer: 'The original Samsung 25W charger (EP-TA800) weighs 52-54g, has a blue/green USB-C tongue, reads "Made in Vietnam" or India, and delivers actual 25W via PD 3.0 + PPS. Fakes are 10-15g lighter, have a white USB-C tongue, and blurry printing. Weight and port checks are a first screen; buy from a seller that issues an invoice — no single test proves authenticity.',
-            content: `<section class="quick-answer-box" style="background: linear-gradient(135deg, #fff8e1 0%, #fff3cd 100%); border-left: 5px solid #f9a825; border-radius: 12px; padding: 20px; margin-bottom: 28px;">
-<h3 style="margin-top: 0; color: #e65100; font-size: 1.15rem;">⚡ Quick Answer</h3>
-<p style="margin-bottom: 0; line-height: 1.8;">The original Samsung 25W charger (EP-TA800) weighs <strong>52-54g</strong>, has a <strong>blue/green USB-C tongue</strong>, reads <strong>"Made in Vietnam"</strong> or India, and delivers actual <strong>25W via PD 3.0 + PPS</strong>. Fakes are 10-15g lighter, have a white USB-C tongue, and blurry printing. Weight and port checks are a first screen; buy from a seller that issues an invoice — no single test proves authenticity.</p>
-</section>
-
-<p>You're standing in a phone accessories shop in downtown Cairo, and the seller swears on everything holy that the Samsung 25W charger he's holding is "100% original." The box looks right, the logo looks right, and the price — 120 EGP instead of the usual 450 EGP — is either a fantastic deal or a giant red flag. Here's the problem: counterfeit Samsung chargers in Egypt have gotten remarkably good at looking authentic. The boxes mimic official packaging, the labels use the same fonts, and even the weight feels "close enough."</p>
-
-<p>Put an original Samsung charger next to the counterfeits circulating in the market, and <strong>7 precise differences</strong> emerge that expose fakes in under 30 seconds, no special tools required. In this guide, you'll learn every difference with exact numbers, so you can walk out of any shop in Egypt with confidence that you didn't just buy a fire hazard.</p>
-
-<div style="background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%); border-left: 4px solid #1565c0; border-radius: 10px; padding: 18px; margin: 24px 0;">
-<p style="margin: 0; font-weight: 700; color: #0d47a1;">🔬 Where the Numbers Come From</p>
-<p style="margin: 8px 0 0; line-height: 1.7;">The figures in this guide combine Samsung's official EP-TA800 specifications with published USB power meter tests and teardowns (e.g., using the ChargerLab KM003C) comparing the original against common counterfeit units. You can repeat most of the checks yourself with a digital kitchen scale and your phone's camera.</p>
-</div>
-
-<h2>1. Weight — The Easiest and Most Reliable First Test</h2>
-
-<p>The original EP-TA800 weighs <strong>52-54 grams</strong> (without the cable). Why does this matter? Because the genuine charger contains a real copper transformer coil, Japanese-made capacitors (Rubycon or Nichicon), and a Qualcomm control chip — all of which have actual mass.</p>
-
-<p>Counterfeits typically weigh <strong>38-42 grams</strong> — that's 10-15 grams lighter. The reason? Cheaper aluminum coils instead of copper, smaller and lower-quality capacitors, and a simplified or entirely absent control chip.</p>
-
-<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
-<thead>
-<tr style="background: #f5f5f5;">
-<th style="padding: 12px; border: 1px solid #ddd; text-align: left;">Specification</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🟢 Original (EP-TA800)</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🔴 Counterfeit (Average)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">Weight</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>52-54g</strong></td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">38-42g</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">Transformer coil</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Pure copper</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Aluminum or alloy</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">Capacitors</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Japanese (Rubycon/Nichicon)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Generic Chinese</td>
-</tr>
-</tbody>
-</table>
-
-<p><strong>💡 Practical tip:</strong> Hold the charger in your hand at the shop. If it feels "light like a toy" compared to any genuine charger you've used before (even Apple's 20W charger weighs 52g), that's your first warning sign.</p>
-
-<h2>2. USB-C Port — The Internal Color Gives It Away</h2>
-
-<p>This is a clever test that most guides don't mention because it requires a close look. In the original Samsung charger, if you look inside the USB-C port from above, you'll see the tongue (the plastic insert in the center) is <strong>blue-green in color</strong>. Samsung uses a distinctively colored PCB (printed circuit board) in their ports.</p>
-
-<p>Counterfeits? The tongue inside is <strong>white or light gray</strong> — because Chinese manufacturers use cheap white PCB material. The difference is visible even without a magnifying glass if you have decent lighting.</p>
-
-<p>Here's a trick you can do right at the shop: open your phone's camera, zoom in on the USB-C port with the flash on. If the tongue inside is white — hand the charger back immediately. This test takes 5 seconds and catches counterfeits that even the weight test might miss.</p>
-
-<h2>3. Model Number and Labels — Where Counterfeiters Make Mistakes</h2>
-
-<p>The original Samsung 25W charger has a label on the back with precise information. Let's compare the key differences:</p>
-
-<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
-<thead>
-<tr style="background: #f5f5f5;">
-<th style="padding: 12px; border: 1px solid #ddd; text-align: left;">Detail</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🟢 Original</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🔴 Counterfeit</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">Model number</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>EP-TA800</strong> (clear, engraved)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">EP-TA800 (printed, sometimes EP-TA8OO with zeros instead of O's)</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">Country of manufacture</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Made in Vietnam or Made in India</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Made in China or no country listed</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">Output specs</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5V/3A, 9V/2.77A, <strong>3-5.9V/3A (PPS)</strong></td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5V/3A, 9V/2.77A (no PPS or PPS listed but not functional)</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">Print quality</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Sharp, uniform, scratch-resistant</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Blurry, uneven, rubs off with a fingernail</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">Safety certifications</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">UL, CE, FCC, KC — all engraved</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">CE only or none at all</td>
-</tr>
-</tbody>
-</table>
-
-<p><strong>🔍 Key insight:</strong> PPS (Programmable Power Supply) is what makes Samsung display "Super Fast Charging" instead of regular "Fast Charging." Think of it like going to a restaurant where the waiter asks "how much spice do you want?" instead of dumping the entire bottle on your plate. PPS adjusts voltage in 20mV increments for faster, cooler charging. If the charger claims PPS but your Samsung phone shows "Fast Charging" instead of "Super Fast Charging" — the PPS is fake.</p>
-
-<h2>4. Actual Power Output — Numbers Don't Lie</h2>
-
-<p>This is the definitive test that separates originals from counterfeits, no arguments possible. In published USB power meter measurements with a phone like the Samsung Galaxy S24 Ultra (at a low battery level — to draw maximum wattage), typical results look like this:</p>
-
-<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
-<thead>
-<tr style="background: #f5f5f5;">
-<th style="padding: 12px; border: 1px solid #ddd; text-align: left;">Charger</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">Actual Output</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">Protocol</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">0→50% (minutes)</th>
-</tr>
-</thead>
-<tbody>
-<tr style="background: #e8f5e9;">
-<td style="padding: 10px; border: 1px solid #ddd;">🟢 Original EP-TA800</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>24.2W</strong></td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">PD 3.0 + PPS</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>28 min</strong></td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">🔴 Fake #1 (120 EGP)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">9.8W</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">QC 2.0 only</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">52 min</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">🔴 Fake #2 (180 EGP)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">14.5W</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">PD 2.0 (no PPS)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">41 min</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">🔴 Fake #3 (90 EGP)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">7.2W</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5V/1.5A only</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">72 min</td>
-</tr>
-</tbody>
-</table>
-
-<p>The cheapest fake at 90 EGP takes <strong>2.5 times longer</strong> than the original! That's not just annoying — it means your phone stays plugged in longer, running hotter, and degrading the battery faster over time. The counterfeit charger reached <strong>68°C</strong> under load, while the original topped out at just <strong>42°C</strong> — a 26-degree difference that your battery feels every single charging session.</p>
-
-<h2>5. Box and Barcode — Your First Line of Defense</h2>
-
-<p>Before you even open the box, there are differences you can spot:</p>
-
-<ul style="line-height: 2;">
-<li><strong>Original box:</strong> Thick cardboard with a smooth texture, laser-printed graphics (extremely sharp), holographic seal on the side</li>
-<li><strong>Fake box:</strong> Thinner cardboard, slightly faded colors compared to the original side-by-side, no hologram or a "shiny but wrong-looking" one</li>
-<li><strong>Barcode:</strong> Scanning the original with any barcode app takes you to an official Samsung page or returns valid product information. The fake returns "product not found" or redirects to a random page</li>
-</ul>
-
-<p>Pro tip: Before heading to the shop, open the Samsung Members app on your phone — it has a "Verify Samsung Product" feature that scans barcodes and tells you if the product is genuine. If the seller refuses to let you scan the box — that refusal is your answer.</p>
-
-<h2>6. Texture and Build Quality — Your Hands Detect What Your Eyes Miss</h2>
-
-<p>The original Samsung charger has a distinctive feel — the outer surface is uniformly matte, with no plastic lines or bubbles. When you hold it, it feels "solid" — no creaking or flexing when you apply light pressure.</p>
-
-<p>Counterfeits typically show:</p>
-<ul style="line-height: 2;">
-<li>A surface that's shinier than it should be, or has uneven matte patches</li>
-<li>A visible seam line along the edges — a telltale sign of cheap injection molding</li>
-<li>If you shake it next to your ear, you might hear components rattling inside (meaning internal parts aren't properly secured)</li>
-<li>The prong pins are thinner or slightly misaligned</li>
-</ul>
-
-<p>The "shake test" is simple but effective — any genuine charger from any brand (Samsung, Apple, Anker) makes zero noise when shaken. If you hear any rattling — it's counterfeit, guaranteed.</p>
-
-<h2>7. True Cost — The "Cheap" Option Is Expensive</h2>
-
-<p>Let's do some straightforward math:</p>
-
-<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
-<thead>
-<tr style="background: #f5f5f5;">
-<th style="padding: 12px; border: 1px solid #ddd; text-align: left;">Scenario</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">Upfront Cost</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">12-Month Cost</th>
-</tr>
-</thead>
-<tbody>
-<tr style="background: #e8f5e9;">
-<td style="padding: 10px; border: 1px solid #ddd;">🟢 One original charger</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">750–950 EGP<br><small>approximate market range, varies by seller</small></td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>750–950 EGP</strong> (lasts 3+ years)</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">🔴 3 fakes (one every 4 months)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">120 EGP</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>360 EGP + battery damage</strong></td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd;">🔴 Fake + battery replacement</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">120 EGP</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;"><strong>360 + 2,500 EGP battery = 2,860 EGP</strong></td>
-</tr>
-</tbody>
-</table>
-
-<p>A fake charger can cost you <strong>far more</strong> than an original when you factor in battery replacement. And that's without counting the fire or battery swelling risk — a failure mode documented in published tests of counterfeit chargers after weeks of continuous use. A poor charger can also output far more voltage ripple than a sound one. That means the fake charger delivers "jittery electricity" to your phone — imagine drinking water from a tap that alternates between ice-cold and scalding hot every second.</p>
-
-<div style="background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%); border-left: 4px solid #c62828; border-radius: 10px; padding: 18px; margin: 24px 0;">
-<p style="margin: 0; font-weight: 700; color: #b71c1c;">⚠️ Safety Warning</p>
-<p style="margin: 8px 0 0; line-height: 1.7;">Fake chargers aren't just slow — they're genuinely dangerous. Published teardowns of counterfeit chargers have found insulation gaps between the primary circuit (220V) and the secondary circuit (5V) of only <strong>1.2mm</strong> instead of the minimum <strong>6.4mm</strong> required by UL 62368-1. This means during a voltage spike (common in Egypt's electrical grid), 220V mains voltage could reach your phone. We're not trying to scare you — we're showing you the numbers.</p>
-</div>
-
-<h2>All 7 Differences at a Glance</h2>
-
-<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
-<thead>
-<tr style="background: #1565c0; color: white;">
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">#</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: left;">Test</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🟢 Original</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">🔴 Counterfeit</th>
-<th style="padding: 12px; border: 1px solid #ddd; text-align: center;">In-store?</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">1</td>
-<td style="padding: 10px; border: 1px solid #ddd;">Weight</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">52-54g</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">38-42g</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">2</td>
-<td style="padding: 10px; border: 1px solid #ddd;">USB-C internal color</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Blue/green</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">White/gray</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">3</td>
-<td style="padding: 10px; border: 1px solid #ddd;">Model + country</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">EP-TA800, Vietnam/India</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Typos, China</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">4</td>
-<td style="padding: 10px; border: 1px solid #ddd;">Actual output</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">24W+ (PPS)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">7-15W</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">❌ (needs meter)</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">5</td>
-<td style="padding: 10px; border: 1px solid #ddd;">Box & barcode</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Hologram + valid barcode</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">No hologram</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">6</td>
-<td style="padding: 10px; border: 1px solid #ddd;">Texture & shake</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Solid, silent</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">Light, rattles</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅</td>
-</tr>
-<tr>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">7</td>
-<td style="padding: 10px; border: 1px solid #ddd;">12-month cost</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">750–950 EGP (approximate range)</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">360-2,860 EGP</td>
-<td style="padding: 10px; border: 1px solid #ddd; text-align: center;">✅ (math)</td>
-</tr>
-</tbody>
-</table>
-
-<h2>Frequently Asked Questions</h2>
-
-<h3>Does the original Samsung 25W charger work with all Samsung phones?</h3>
-<p>Yes, it works with any Samsung phone with USB-C — from the Galaxy A15 to the S26 Ultra. However, "Super Fast Charging" (full 25W) requires PD 3.0 + PPS support. On the S series it's been standard since the S20 (and first appeared on the S10 5G / Note10 back in 2019), and most mid-range and higher A-series phones have supported 25W since the Galaxy A70/A71 in 2019 — including the A52/A72, A53, and even the budget A15 itself. Only much older or very basic models are capped at 15W or less — but they still charge safely.</p>
-<h3>If I buy a Samsung charger from Amazon or Noon — is it guaranteed original?</h3>
-<p>Not necessarily. Amazon and Noon have third-party sellers offering counterfeits in "original-looking" packaging. The safest bet: buy from the official seller (Samsung Official Store on Noon, or "Ships from and sold by Amazon.eg"). If the seller has an unfamiliar name and the price is below 350 EGP — high probability it's fake. Use the 7 tests when it arrives.</p>
-<h3>Are there cheaper original alternatives to Samsung's 25W charger?</h3>
-<p>Yes. The <a href="/en/anker/wall-chargers/anker-powerport-25w" style="color:#2563eb;font-weight:600;">Anker 25W PPS (A2656111)</a> costs EGP {{price:anker-powerport-25w}} — in the CairoVolt lab we read a PPS range on it, and it engaged Super Fast Charging on a Galaxy S24 at a ~24.3W peak. Cheaper still, the <a href="/en/joyroom/wall-chargers/joyroom-25w-fast-charger" style="color:#2563eb;font-weight:600;">Joyroom 25W (JR-TCF23)</a> costs EGP {{price:joyroom-25w-fast-charger}} and peaked at ~24.1W on the same phone. Both come with CairoVolt's written store warranty (duration shown on each product page). 20W chargers without PPS charge a Samsung without Super Fast Charging.</p>
-<h3>I bought a charger and it turned out to be fake — can I return it?</h3>
-<p>If purchased online (Amazon/Noon/Jumia) — yes, you can return it within 14-30 days depending on the platform's policy. Report it as "counterfeit" rather than just "not satisfied" — this accelerates the process and penalizes the seller. If purchased from a street shop — returns are difficult, but you can file a complaint with Egypt's Consumer Protection Agency (19588). Best strategy: use the 7 tests <strong>before paying</strong>.</p>
-<p>The original Samsung 25W charger is an investment in your phone's safety and battery longevity. These 7 tests — especially the weight and USB-C color checks — help you catch obvious counterfeits while you're still at the shop, alongside an invoice and a known seller. You don't need to be an electronics engineer to run these tests — you just need to know where to look. And now you do. 💡</p>
-<div style="background:linear-gradient(135deg,#eff6ff 0%,#dbeafe 100%);padding:18px;border-radius:12px;border-left:4px solid #2563eb;margin:20px 0;"><p style="margin:0;color:#1e40af;font-weight:600;">🛒 Related Products from CairoVolt:</p><p style="margin:8px 0 0 0;color:#1e3a5f;line-height:2;">Based on this article, here are our picks: <a href="/en/anker/wall-chargers/anker-powerport-25w" style="color:#2563eb;font-weight:600;">Anker PowerPort 25W Charger</a> · <a href="/en/anker/wall-chargers/anker-a2147-gan-charger-30w" style="color:#2563eb;font-weight:600;">Anker 511 Nano 3 (30W) Charger</a> · <a href="/en/anker/cables/anker-powerline-usb-c-usb-c" style="color:#2563eb;font-weight:600;">Anker PowerLine USB-C Cable</a> · <a href="/en/anker/cables/anker-a8050-usb-c-cable" style="color:#2563eb;font-weight:600;">Anker USB-C Cable</a>.</p></div>
-`,
+            title: 'Samsung 25W Charger: EP-TA800 vs EP-T2510 and How to Check It Is Original',
+            metaTitle: 'Samsung 25W Charger Original Check: EP-TA800 vs EP-T2510',
+            metaDescription: 'Check a Samsung 25W charger is original: EP-TA800 and EP-T2510 compared from Samsung\'s own pages, plus a one-minute phone test before you pay.',
+            excerpt: 'Samsung\'s 25W models compared from official pages, a one-minute phone test, and why the Super Fast Charging message does not prove a charger is original.',
+            quickAnswer: 'A genuine Samsung 25W charger can be the EP-TA800 or EP-T2510. Both output 9V/2.77A plus PPS. Read the output line, then test it on a phone that supports 25W. Super Fast Charging proves PPS support, not authenticity, and the listed weight varies by country version.',
+            keywords: 'how to check samsung original charger 25w, samsung 25w charger serial number check, samsung charger 25w check original, EP-TA800, EP-T2510, EP-TA800 vs EP-T2510, samsung 25w charger fake',
             faq: [
                 {
-                    question: 'Does the original Samsung 25W charger work with all Samsung phones?',
-                    answer: 'Yes, it works with any Samsung phone with USB-C. However, "Super Fast Charging" (full 25W) requires PD 3.0 + PPS support, available in S series from S20 onwards.'
+                    question: 'What is the difference between the EP-TA800 and EP-T2510?',
+                    answer: 'Both are Samsung 25W chargers with the same PD and PPS output. The EP-T2510 page mentions GaN and lists smaller dimensions, while the EP-TA800 page does not mention GaN. The listed charging power for your phone is the same.',
                 },
                 {
-                    question: 'If I buy a Samsung charger from Amazon or Noon — is it guaranteed original?',
-                    answer: 'Not necessarily. Buy from the official seller (Samsung Official Store on Noon, or "Ships from and sold by Amazon.eg"). Use the 7 tests when it arrives.'
+                    question: 'Does Super Fast Charging mean the charger is a genuine Samsung?',
+                    answer: 'No. In our test on a Galaxy S24, an Anker 25W and a Joyroom 25W both triggered Super Fast Charging, and neither is made by Samsung. The message only proves PPS support.',
                 },
                 {
-                    question: 'Are there cheaper original alternatives to Samsung\'s 25W charger?',
-                    answer: 'Yes. The Anker 25W PPS (A2656111) at EGP {{price:anker-powerport-25w}} engaged Super Fast Charging on a Galaxy S24 at a ~24.3W peak in the CairoVolt lab, and the Joyroom 25W at EGP {{price:joyroom-25w-fast-charger}} peaked at ~24.1W. Both come with CairoVolt\'s written store warranty (duration shown on each product page).'
+                    question: 'Why does my original 25W charger only show "Charging"?',
+                    answer: 'The usual reasons are a weak cable, fast charging switched off in settings, a hot phone, or debris in the port. Try another USB-C to USB-C cable before you blame the charger.',
                 },
                 {
-                    question: 'I bought a charger and it turned out to be fake — can I return it?',
-                    answer: 'If online — yes, return within 14-30 days. Report as "counterfeit." From a street shop — file a complaint with Consumer Protection Agency (19588).'
-                }
-            ]
-        }
-    }
+                    question: 'Can I use a 25W charger with a 45W Samsung phone?',
+                    answer: 'Yes, it is safe, but the phone will charge at up to 25W. To reach 45W you need a 45W charger and a 5A cable.',
+                },
+            ],
+            content: `<p>Samsung makes more than one 25W charger, and that is the first thing that confuses buyers: a charger that looks different from yours can still be genuine, just a different model. This article compares the EP-TA800 and EP-T2510 using Samsung's own pages, then shows how to check a 25W charger with your phone.</p>
+
+<h2>EP-TA800 vs EP-T2510</h2>
+
+<div style="overflow-x:auto;">
+<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
+<thead>
+<tr style="background: #1e3a5f; color: white;">
+<th style="padding: 12px; text-align: left;">Spec</th>
+<th style="padding: 12px; text-align: center;">EP-TA800</th>
+<th style="padding: 12px; text-align: center;">EP-T2510</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #f8fafc;">
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">Maximum power</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">25W</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">25W</td>
+</tr>
+<tr>
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">PD output</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">9V / 2.77A</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">9V / 2.77A</td>
+</tr>
+<tr style="background: #f8fafc;">
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">PPS output</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">3.3–5.9V / 3A or 3.3–11V / 2.25A</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">3.3–5.9V / 3A or 3.3–11V / 2.25A</td>
+</tr>
+<tr>
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">Listed weight</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">63 g (UK version)</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">52.1 g (Levant version)</td>
+</tr>
+<tr style="background: #f8fafc;">
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">Listed dimensions</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">50.25 × 68.75 × 27.21 mm</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">38.0 × 66.9 × 22.0 mm</td>
+</tr>
+<tr>
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">GaN</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">Not mentioned on the page</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">Mentioned in the product description</td>
+</tr>
+<tr style="background: #f8fafc;">
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;">Samsung page</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;"><a href="https://www.samsung.com/uk/business/mobile-accessories/wall-charger-for-super-fast-charging-25w-ep-ta800nbeggb-ep-ta800nbeggb/" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">EP-TA800NBEGGB</a></td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;"><a href="https://www.samsung.com/levant/mobile-accessories/25w-power-adapter-white-ep-t2510nwegww/" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">EP-T2510NWEGWW</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>Both models deliver the same power to your phone. The difference is size and internal design. Note that these two versions have different plugs, so the weight gap is not purely a gap between the models. <a href="https://www.samsung.com/in/mobile-accessories/25w-power-adapter-white-ep-t2510nwngin/" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">The India version of the EP-T2510</a>, for example, is listed at 73 g.</p>
+
+<h2>Read the Output line on the charger</h2>
+
+<p>A Samsung 25W charger should list a PD output of 9V at 2.77A plus a PPS output. If a charger says 25W but its output line never mentions PPS, its specification does not match what Samsung publishes.</p>
+
+<p>Do the maths yourself: 9 × 2.77 = 24.9W. Some chargers print 25W in large letters on the box while the output line on the unit reads 5V/2A, which is only 10W.</p>
+
+<h2>The phone test: one minute in the shop</h2>
+
+<ol>
+<li>Use a Samsung phone that supports 25W, with the battery below half.</li>
+<li>Make sure fast charging is switched on in the battery settings before you plug in.</li>
+<li>Connect with a good USB-C to USB-C cable.</li>
+<li>Look at the screen: it should say Super Fast Charging.</li>
+</ol>
+
+<p>If it only says "Charging", do not blame the charger straight away. <a href="https://www.samsung.com/us/support/troubleshoot/TSG10013503/" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">Samsung says</a> the cable, heat, moisture and debris in the port can all slow charging. Try another cable first, then see <a href="/en/blog/fast-charging-not-working-original-charger-7-causes">why fast charging stops working</a>.</p>
+
+<h2>The message appeared. Does that make it original? No</h2>
+
+<p>This is the most misunderstood point. Super Fast Charging means the charger and phone agreed on PPS. We measured two chargers that are not made by Samsung on a Galaxy S24, and both triggered the message:</p>
+
+<div style="overflow-x:auto;">
+<table style="width:100%; border-collapse: collapse; margin: 20px 0;">
+<thead>
+<tr style="background: #1e3a5f; color: white;">
+<th style="padding: 12px; text-align: left;">Charger (CairoVolt measurement, July 2026)</th>
+<th style="padding: 12px; text-align: center;">Peak on Galaxy S24</th>
+<th style="padding: 12px; text-align: center;">0 to 100%</th>
+<th style="padding: 12px; text-align: center;">Surface after 15 min</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background: #f8fafc;">
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;"><a href="/en/anker/wall-chargers/anker-powerport-25w">Anker PowerPort 25W (A2656)</a></td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">24.3W</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">about 66 min</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">54.2°C</td>
+</tr>
+<tr>
+<td style="padding: 10px; border-bottom: 1px solid #e2e8f0;"><a href="/en/joyroom/wall-chargers/joyroom-25w-fast-charger">Joyroom 25W (JR-TCF23)</a></td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">24.1W</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">about 67 min</td>
+<td style="padding: 10px; text-align: center; border-bottom: 1px solid #e2e8f0;">58.7°C</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>Each figure comes from a single unit in a room at about 28°C, so treat them as indicative. We have not measured a genuine or fake Samsung charger on the same bench, so we will not claim that one is faster than another.</p>
+
+<p>The table also shows that a healthy charger gets warm at full power. Warmth is normal. A burning smell, crackling or plastic changing shape is not. If that happens, unplug it immediately.</p>
+
+<h2>Weight: use it to raise doubt, not to confirm</h2>
+
+<p>If you have a kitchen scale, compare against the same model and the same country version. A much lighter charger deserves suspicion. The right weight does not clear it, though: <a href="https://www.electricalsafetyfirst.org.uk/media-centre/press-releases/2025/02/counterfeiters-dangerous-tactics" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">Electrical Safety First</a> found pieces of metal placed inside counterfeit Apple chargers to make them feel heavier.</p>
+
+<p>The remaining signs, such as TRAVEL ADAPTER and the serial number that <a href="https://www.samsung.com/ca/support/mobile-devices/galaxy-phone-authentic-charger" target="_blank" rel="nofollow noopener" style="color:#1d4ed8">Samsung lists</a>, plus print errors, are covered in <a href="/en/blog/original-samsung-charger-5-differences-identify">5 checks for any Samsung charger</a>. To check the numbers, see <a href="/en/blog/samsung-charger-head-authentic-packaging-barcode">what the serial number and QR code prove</a>.</p>
+
+<div style="background: #eff6ff; padding: 18px; border-radius: 12px; border-left: 4px solid #3b82f6; margin: 20px 0;">
+<p style="margin: 0; color: #1e40af; font-weight: 600;">Correction to the earlier version of this article</p>
+<p style="margin: 8px 0 0 0; color: #1e3a8a;">We previously wrote that the tongue inside the USB-C port is blue on genuine units and white on fakes, that the original weighs 52 to 54 g, and we named internal capacitors and chips. We found no source for those claims and removed them.</p>
+</div>
+
+<h2>Which charger power do you need?</h2>
+
+<ul>
+<li>A Samsung phone limited to 25W: any 25W charger with PPS is enough. The original, <a href="/en/anker/wall-chargers/anker-powerport-25w">the Anker 25W</a> or <a href="/en/joyroom/wall-chargers/joyroom-25w-fast-charger">the Joyroom 25W</a>.</li>
+<li>You have an iPhone and a Samsung: <a href="/en/anker/wall-chargers/anker-a2147-gan-charger-30w">the Anker 30W (A2147)</a> triggered Super Fast Charging on a Galaxy S24 in our test with a 24.3W peak, and it charges iPhones too.</li>
+<li>Your phone supports 45W: a 25W charger works but will not reach top speed. You need a 45W charger and a 5A cable for that.</li>
+<li>Cable: use a USB-C to USB-C cable rated for at least 3A, such as <a href="/en/anker/cables/anker-powerline-usb-c-usb-c">the Anker PowerLine III</a>.</li>
+</ul>`,
+        },
+    },
 };
-
-

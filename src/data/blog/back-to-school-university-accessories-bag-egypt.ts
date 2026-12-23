@@ -4,7 +4,7 @@ export const back_to_school_university_accessories_bag_egypt: BlogArticle = {
     slug: 'back-to-school-university-accessories-bag-egypt',
     category: 'buying-guide',
     publishDate: '2026-06-13',
-    modifiedDate: '2026-10-04',
+    modifiedDate: '2026-12-23',
     readingTime: 8,
     relatedProducts: [
         'anker-zolo-a110d-10000',
@@ -162,7 +162,7 @@ export const back_to_school_university_accessories_bag_egypt: BlogArticle = {
     <li style="margin-bottom:12px;">⏰ <strong>منبهات صامتة (vibration):</strong> بتصحّيك في المحاضرة من غير ما الدكتور يسمع (كلنا عملناها، متنكرش).</li>
     <li style="margin-bottom:12px;">📱 <strong>إشعارات واتساب من غير ما تطلع الموبايل:</strong> الدكتور بيزعل لما تبص في الموبايل — الساعة invisible.</li>
     <li style="margin-bottom:12px;">📅 <strong>تقويم المحاضرات:</strong> بتفكّرك بالمحاضرة الجاية قبلها بـ 10 دقايق — مفيش "نسيت عندي سكشن!".</li>
-    <li style="margin-bottom:12px;">🏃 <strong>تتبّع النوم:</strong> الطالب اللي بينام 4 ساعات بس يقدر يشوف Pattern نومه ويحسّنه (الدراسات بتقول كل ساعة نوم إضافية = 15% تحسّن في التركيز).</li>
+    <li style="margin-bottom:12px;">🏃 <strong>تتبّع النوم:</strong> الطالب اللي بينام 4 ساعات بس يقدر يشوف Pattern نومه ويحسّنه.</li>
     <li style="margin-bottom:12px;">⌚ <strong>ساعة عادية:</strong> أيوا، ساعات بننسى إن الساعة الذكية هي كمان... ساعة. بتديك الوقت من غير ما تفتح الموبايل وتضيع 20 دقيقة على Instagram.</li>
 </ul>
 
@@ -415,7 +415,7 @@ export const back_to_school_university_accessories_bag_egypt: BlogArticle = {
     <li style="margin-bottom:12px;">⏰ <strong>Silent alarms (vibration):</strong> Wake you up during lectures without the professor hearing (we've all done it, don't deny it).</li>
     <li style="margin-bottom:12px;">📱 <strong>WhatsApp notifications without pulling out your phone:</strong> Professors get annoyed when you look at your phone — the watch is invisible.</li>
     <li style="margin-bottom:12px;">📅 <strong>Lecture calendar:</strong> Reminds you of the next lecture 10 minutes before — no more "I forgot I had a tutorial!"</li>
-    <li style="margin-bottom:12px;">🏃 <strong>Sleep tracking:</strong> Students who sleep only 4 hours can monitor their sleep patterns and improve them (studies show each additional hour of sleep = 15% improvement in focus).</li>
+    <li style="margin-bottom:12px;">🏃 <strong>Sleep tracking:</strong> Students who sleep only 4 hours can monitor their sleep patterns and improve them.</li>
     <li style="margin-bottom:12px;">⌚ <strong>A regular watch:</strong> Yes, sometimes we forget that a smartwatch is also... a watch. It tells you the time without opening your phone and losing 20 minutes on Instagram.</li>
 </ul>
 
